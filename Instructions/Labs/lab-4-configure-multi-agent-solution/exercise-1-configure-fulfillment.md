@@ -33,7 +33,7 @@ Create the Fulfillment agent inside the **Customer Support Rep Assistant** solut
 
 1. Go to [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`. From the **...** menu next to your username, select **Solutions** and confirm your preferred solution is **Customer Support Rep Assistant**.
 
-1. In the left navigation, select **Agents**, then select **+ New agent**.
+1. In the left navigation, select **Agents**, then select **New agent**.
 
 1. Give the agent these values:
 

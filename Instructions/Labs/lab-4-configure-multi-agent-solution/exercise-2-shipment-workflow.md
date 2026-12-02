@@ -34,7 +34,7 @@ Create a new Copilot Studio workflow with an agent-callable trigger. This is the
 
 1. In [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`, from the left navigation, select **Workflows**.
 
-1. On the **Workflows** page, select **+ New workflow** → **Workflow**.
+1. On the **Workflows** page, select **New workflow** → **Workflow**.
 
     The flow designer opens with a **Start** node.
 
