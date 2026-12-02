@@ -1,7 +1,7 @@
 ---
 lab:
   title: '1.1: Create a Power Platform environment'
-  description: In this exercise, you create a Power Platform Trial environment with Dataverse to host the Copilot Studio agent and every component you build in this lab.
+  description: In this exercise, you create a Power Platform Sandbox environment with Dataverse to host the Copilot Studio agent and every component you build in this lab.
   duration: 10 minutes
   level: 200
   islab: true
@@ -16,11 +16,11 @@ Across this lab, you build the **Customer Support Rep Assistant** — an agent f
 
 A Power Platform **environment** is the top-level container that scopes users, data, and apps. Every Copilot Studio agent runs inside one, and every solution, Dataverse table, workflow, and connection lives inside that same boundary. Choosing the environment intentionally — and confirming Dataverse is available — sets the isolation and governance boundary for everything else in this lab.
 
-In this exercise, you create a **Trial** environment with Dataverse in the Power Platform admin center and switch Copilot Studio into it, so the Customer Support Rep Assistant and its downstream components have a dedicated, isolated place to live.
+In this exercise, you create a **Sandbox** environment with Dataverse in the Power Platform admin center and switch Copilot Studio into it, so the Customer Support Rep Assistant and its downstream components have a dedicated, isolated place to live.
 
 You will complete the following tasks:
 
-- Create a Trial environment with Dataverse.
+- Create a Sandbox environment with Dataverse.
 - Confirm the environment is available in Copilot Studio.
 
 This exercise should take approximately **10** minutes to complete.
@@ -30,11 +30,11 @@ This exercise should take approximately **10** minutes to complete.
 To complete this exercise, you need:
 
 - Access to Microsoft Copilot Studio in your environment.
-- Permissions to create a Trial environment in the tenant.
+- Permissions to create a Sandbox environment in the tenant.
 
-## Task 1 — Create a Trial environment with Dataverse
+## Task 1 — Create a Sandbox environment with Dataverse
 
-Create the environment that will host your agent and its Dataverse data. Choosing **Trial** keeps this work isolated from any production or shared environments in the tenant, and adding Dataverse at creation time avoids a separate provisioning step later when workflows need tables to write to.
+Create the environment that will host your agent and its Dataverse data. Choosing **Sandbox** keeps this work isolated from any production or shared environments in the tenant, and adding Dataverse at creation time avoids a separate provisioning step later when workflows need tables to write to.
 
 1. In a web browser, navigate to [Power Platform admin center](https://admin.powerplatform.microsoft.com/manage/environments) at `https://admin.powerplatform.microsoft.com/manage/environments` and sign in with your lab credentials.
 
@@ -47,14 +47,14 @@ Create the environment that will host your agent and its Dataverse data. Choosin
     | Field | Value |
     |---|---|
     | Name | *Your name* |
-    | Type | **Trial (subscription-based)** |
+    | Type | **Sandbox** |
     | Macro Region Geography | **North America** (or the region closest to you) |
     | Environment group | **None** |
     | Add a Dataverse data store? | **Yes** |
     | Pay-as-you-go with Azure? | **No** |
 
    > [!NOTE]
-   > The **Trial** environment type is free per user and is intended for individual maker work. It doesn't count against production capacity in the tenant.
+   > A **Sandbox** environment is a non-production environment intended for development and testing. Creating a **Sandbox** environment requires available tenant capacity.
 
 1. Select **Next**. In the **Add Dataverse** step, enter the following values:
 
