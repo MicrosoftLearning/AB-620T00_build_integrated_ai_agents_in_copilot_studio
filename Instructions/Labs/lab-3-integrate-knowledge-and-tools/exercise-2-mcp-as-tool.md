@@ -17,7 +17,7 @@ You will complete the following tasks:
 
 - Seed your calendar with two support-ops events.
 - Register the Work IQ MCP server as a tool.
-- Review the discovered tools, scope them, and add a description that guides tool selection.
+- Review the discovered sources, scope them, and add a description that guides tool selection.
 - Test the tool through the agent's **Preview** tab.
 
 This exercise should take approximately **20** minutes to complete.
@@ -77,25 +77,25 @@ Register the Work IQ MCP server as a tool on the agent. Copilot Studio contacts 
 
 1. Select **Done**. Copilot Studio contacts the MCP server, negotiates the protocol handshake, and lists the tools the server exposes. You land on the tool detail page.
 
-## Task 3 — Review the discovered tools and describe when to use the server
+## Task 3 — Review the available sources and describe when to use the Work IQ
 
-Review the tools the MCP server published and add a server-level description that helps the agent decide when to reach for this server. Unlike a connector where you hand-tune a single action, MCP gives you two levers: which of the published tools stay enabled, and the server-level description that decides when the agent uses this server at all.
+Review the sources available through the MCP server and add instructions that help the agent decide when to use Work IQ. Unlike a connector where you configure an individual action, Work IQ provides access to multiple Microsoft 365 sources. You can choose which sources are available to the agent and use the agent instructions to guide when it should use Work IQ for a given question.
 
-1. In the tool detail page, review the **Tools** section. Each row shows a name and description supplied by the MCP server itself — search and retrieval tools spanning email, meetings, chats, and files.
+1. In the **Edit tool** dialog, review the **Sources** section. Each row shows a service Work IQ can use — such as **SharePoint**, **OneDrive**, **Outlook mail**, **Teams**, **Calendar**, and **People** — along with its access level and a short description of its capabilities.
 
-1. If you don't need every published tool, turn off the **Allow all** toggle and use the per-tool toggles to disable the ones you don't want the agent to invoke. For this scenario, leave the search and retrieval tools on and disable any action-shaped tools (send, delete, schedule) — the rep-facing agent should only be reading workplace context, not modifying it.
+1. Review the available sources and deselect any that aren't needed for this scenario. Keep the sources the agent needs to search and retrieve relevant workplace context enabled.
 
     > [!NOTE]
     > By default, Work IQ operates in **read-only** mode. Write operations are only available if a tenant admin has explicitly enabled them in the Microsoft 365 admin center. See [Work IQ in Copilot Studio (preview)](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`. The read-only default is appropriate for this scenario.
 
-1. Guide the orchestrator from the agent's instructions. In the components panel, open **Instructions** and add:
+1. Guide the orchestrator from the agent's instructions. On the **Build** tab, in the **Instructions** area, add the following:
 
     ```text
     Use the Work IQ tool to search the rep's workplace context — calendar events, emails, meetings, chats, and files — for support-ops information: policy-change dates, confirmed product defects, escalation timing, and prior interactions with a customer or about a SKU. Use it when the rep asks when something changed, whether anything on the calendar covers a SKU, when a defect was confirmed, or similar time-anchored or prior-context questions.
     ```
 
     > [!NOTE]
-    > **MCP tradeoff.** Because the MCP server publishes its own per-tool descriptions, you get automatic discovery and versioning but you can't hand-tune the description of any individual tool inside the server. The server-level instructions you add here are your one lever for guiding the orchestrator toward this server as a whole — it's what the agent reads when deciding "should I use this MCP for the rep's question?" It doesn't affect which specific item the MCP returns once the agent has picked it — that's a search-relevance decision the server makes internally against whatever's in the connected account's workplace context.
+    > **MCP tradeoff.** Because the MCP server publishes descriptions of its available capabilities, you get automatic discovery and versioning but can't customize the description of each capability individually in Copilot Studio. Use the agent instructions to guide the orchestrator on when to use Work IQ for the rep's question. These instructions guide the choice to use Work IQ but don't determine which specific workplace content Work IQ returns.
 
 1. Select **Save**.
 
@@ -129,4 +129,4 @@ If either prompt returns "no relevant results found" and you've already waited f
 > [!NOTE]
 > **You can swap or extend this MCP tool.** The Add-a-tool picker includes several Microsoft-provided MCP servers alongside Work IQ. To swap, remove the Work IQ tool and add an alternate MCP from the same picker, updating the server-level description in Task 3 to match. You can also *add* a second MCP alongside Work IQ. If you do, tighten each server-level description so the orchestrator can tell them apart — otherwise both will match the same rep prompts and routing becomes noisy.
 
-You've registered a preview MCP server, scoped which of its tools the agent can call, and validated that the orchestrator picks up support-ops context from your calendar when the rep asks about it. In the next exercise, you add a connector operation as a tool and see how the two integration primitives — connector-based and MCP-based — work together in a multi-tool test.
+You've registered a preview MCP server, scoped which of its sources the agent can access, and validated that the orchestrator picks up support-ops context from your calendar when the rep asks about it. In the next exercise, you add a connector operation as a tool and see how the two integration primitives — connector-based and MCP-based — work together in a multi-tool test.
