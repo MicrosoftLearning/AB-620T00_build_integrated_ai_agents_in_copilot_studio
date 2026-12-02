@@ -42,15 +42,16 @@ Create the environment that will host your agent and its Dataverse data. Choosin
 
 1. On the **Environments** page, select **+ New** on the command bar.
 
-1. In the **New environment** panel, enter the following values:
+1. In the **New environment** panel, configure the following values:
 
     | Field | Value |
     |---|---|
     | Name | *Your name* |
-    | Type | **Trial** |
+    | Type | **Trial (subscription-based)** |
     | Macro Region Geography | **North America** (or the region closest to you) |
     | Environment group | **None** |
     | Add a Dataverse data store? | **Yes** |
+    | Pay-as-you-go with Azure? | **No** |
 
    > [!NOTE]
    > The **Trial** environment type is free per user and is intended for individual maker work. It doesn't count against production capacity in the tenant.
@@ -62,6 +63,7 @@ Create the environment that will host your agent and its Dataverse data. Choosin
     | Language | **English (United States)** |
     | Currency | **USD ($)** |
     | Security group | **None** |
+    | Enable Dynamics 365 apps? | **No** |
     | Deploy sample apps and data? | **No** |
 
 1. Select **Save** and wait for the environment state to reach **Ready**. Use the **Refresh** button on the command bar to update the status.
