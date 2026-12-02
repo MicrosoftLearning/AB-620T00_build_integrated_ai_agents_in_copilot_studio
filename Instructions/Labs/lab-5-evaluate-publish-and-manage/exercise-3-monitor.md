@@ -47,7 +47,7 @@ Copilot Credits track the metered cost of every agent turn, tool invocation, and
 
 1. In the **Monitor** view, confirm the date range selector in the upper right covers your lab activity.
 
-1. Review **Total estimated credits used** for the Customer Support Rep Assistant. The value is an estimate and may lag behind your most recent test conversations.
+1. Review **Total credits used** for the Customer Support Rep Assistant. The value is an estimate and may lag behind your most recent test conversations.
 
 1. Note what the card shows:
 
@@ -63,6 +63,9 @@ Copilot Credits track the metered cost of every agent turn, tool invocation, and
 Transcripts are the ground-truth record of what actually happened in each conversation — which agent handled which turn, which tools fired, and where the agent recovered or fell back. This is where you spot patterns the aggregate KPIs hide.
 
 1. On the **Monitor** view, in the **Sessions** table, select a session from your Microsoft Teams or Microsoft 365 Copilot testing to open its transcript. Use the **Channel** filter or select **See all** if you need to find a specific session.
+
+   > [!NOTE]
+   > If no sessions are available yet, review the **Sessions** area to familiarize yourself with where session and transcript data appears.
 
 1. For at least two transcripts:
 
