@@ -99,4 +99,6 @@ Run a single multi-tool prompt end-to-end. One well-shaped prompt is enough to e
 
     If the agent skips **Send ad-hoc email** and relies on the workflow's built-in confirmation email, note the deviation. Exercise 3 in Lab 4 revisits the `product-troubleshooting` skill to give the agent stronger tool-selection guidance. If the agent skips the **Work IQ** check, tighten the instructions you added in Exercise 2, Task 3 so they more directly match prompts about product defects and policy dates.
 
+    If the agent asks whether to use an existing return authorization or create a new one, instruct it to create a new return authorization. If prompted to choose an email address, use the email address of the tenant account you're using for the lab.
+
 You've now built the full tool inventory for the rep-facing agent — two workflow-as-tools, one MCP-as-tool over workplace context, and one connector-as-tool for ad-hoc email — and confirmed the orchestrator can pick the right tool for each shape of rep request.
