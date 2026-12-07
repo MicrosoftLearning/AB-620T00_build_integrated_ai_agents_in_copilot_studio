@@ -60,6 +60,8 @@ Create the evaluation and upload the test set. Copilot Studio runs each conversa
 
 1. Select **+ Create your first evaluation**. If an evaluation already exists, select **+ New evaluation** instead. You're presented with multiple options for providing conversations for testing. For this exercise, you'll upload the CSV file containing the provided sample conversations to test against.
 
+1. Select **Conversations**.
+
 1. Upload `assets/eval-test-set.csv`.
 
 1. Name the evaluation `End-to-end evaluation`.
@@ -74,7 +76,7 @@ Create the evaluation and upload the test set. Copilot Studio runs each conversa
 
 1. Select **Save** to save the profile and connection.
 
-1. Select **Evaluate** to run the evaluation using the test set. The evaluation processes each conversation in the test set. This process might take several minutes.
+1. Select **Run** to run the evaluation using the test set. The evaluation processes each conversation in the test set. This process might take several minutes.
 
 ## Task 3 — Review results
 

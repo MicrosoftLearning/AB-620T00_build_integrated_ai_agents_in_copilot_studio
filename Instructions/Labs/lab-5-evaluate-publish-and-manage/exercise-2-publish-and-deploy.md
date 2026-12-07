@@ -48,7 +48,7 @@ Add Microsoft Teams and Microsoft 365 Copilot as channels. Both surfaces are han
 
 1. Select **Teams + Microsoft 365**.
 
-1. Select **Microsoft 365 Copilot and Microsoft Teams**.
+1. Select **Microsoft Copilot and Microsoft Teams**.
 
 1. Select **Add channel**. Wait for publish to complete.
 
