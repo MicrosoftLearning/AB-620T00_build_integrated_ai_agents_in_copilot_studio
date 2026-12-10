@@ -1,12 +1,16 @@
-# Microsoft Lab Exercises
-<!-- Change the title above as appropriate -->
+# AB-620 hands-on labs
 
-<!-- Review the notes in the index.md file to set up the repo for GitHub Pages -->
+Build an integrated AI agent solution in Microsoft Copilot Studio. Complete Labs 1–5 in order in one environment, or start at a later lab by importing its cumulative starter solution and checking the sample data and connections.
 
-This repo contains exercises and supporting files for Microsoft skilling content.
+| Start at | Setup instructions |
+| --- | --- |
+| Lab 1 — Design and configure an agent | [Create a Power Platform environment](Instructions/Labs/lab-1-design-and-configure-agent/exercise-1-create-environment.md) |
+| Lab 2 — Add workflows | [Import the starting agent and Dataverse tables](Instructions/Labs/lab-2-add-workflows-to-agent/exercise-0-setup.md) |
+| Lab 3 — Integrate knowledge and tools | [Set up the starting agent and workflows](Instructions/Labs/lab-3-integrate-knowledge-and-tools/exercise-0-setup.md) |
+| Lab 4 — Configure a multi-agent solution | [Set up the starting orchestrator](Instructions/Labs/lab-4-configure-multi-agent-solution/exercise-0-setup.md) |
+| Lab 5 — Evaluate, publish, and monitor | [Set up the starting multi-agent solution](Instructions/Labs/lab-5-evaluate-publish-and-manage/exercise-0-setup.md) |
 
-The exercises may be used in both self-paced skilling experiences on [Microsoft Learn](https://learn.microsoft.com) and in Microsoft authorized instructor-led training.
-<!-- Update the paragraph above with a link to a specific Learning Path or course as appropriate -->
+If you've already completed the preceding lab in the same environment, **keep that state**. Don't import an unmanaged starter over existing work. The ZIPs include solution components but not sample rows or your account's connections. See [sample-data import instructions](Instructions/Labs/environment-setup/import-sample-data.md) if you need the rows. Check connectors and test email recipients before invoking workflows or running evaluations.
 
 ## Information for MCTs
 <!-- You can remove this section if the exercises will not be used to support Microsoft Official Curriculum ILT -->
