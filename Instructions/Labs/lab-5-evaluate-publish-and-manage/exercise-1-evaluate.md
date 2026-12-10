@@ -27,7 +27,7 @@ This exercise should take approximately **30** minutes to complete.
 
 ## Before you start
 
-This exercise assumes you have the full multi-agent **Customer Support Rep Assistant** solution in place: the orchestrator plus the connected Fulfillment specialist, both return and refund workflows attached to the orchestrator, the Fulfillment agent's Products tool and shipment workflow attached, and all skills and tools configured. To reach this starting state, complete [Lab 4](../lab-4-configure-multi-agent-solution/exercise-1-configure-fulfillment.md).
+This exercise assumes you have the full multi-agent **Customer Support Rep Assistant** solution in place: the orchestrator plus the connected Fulfillment specialist, both return and refund workflows attached to the orchestrator, the Fulfillment agent's Products tool and shipment workflow attached, and all skills and tools configured. If you completed Lab 4 in this environment, keep your work. If you are starting at this lab, complete [Exercise 0 — Set up the starting state for evaluation](exercise-0-setup.md) to import and check the Lab 5 starter and sample data before running the evaluation.
 
 You also need the [eval-test-set.csv](assets/eval-test-set.csv) file. If it opens in the browser, press **Ctrl+S** to save it to your computer.
 
