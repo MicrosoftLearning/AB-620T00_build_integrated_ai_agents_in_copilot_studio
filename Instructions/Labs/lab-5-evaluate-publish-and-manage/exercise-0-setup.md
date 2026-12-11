@@ -28,7 +28,7 @@ You need access to Copilot Studio in an environment with Dataverse, permission t
 If you completed [the previous lab](../lab-4-configure-multi-agent-solution/exercise-3-connect-and-test.md) in this environment, **keep that solution**. Don't import an unmanaged starter over existing work: it can overwrite customizations. For a fresh start, use an environment without a **Customer Support Rep Assistant** solution. The starter contains the agents, tools, workflows, and table definitions, **not** sample rows.
 
 > [!IMPORTANT]
-> The supplied evaluation test set is designed with read-only prompts and doesn't explicitly request workflow actions or email. The agent still has action tools and can select them, so use an isolated environment and controlled email and approval recipients. The baseline doesn't validate action workflows; test those separately.
+> Evaluation prompts can invoke tools that perform actions. Confirm that workflows target the current Dataverse environment and use approved test mailboxes and approval recipients. Don't use real customer or production addresses. The read-only baseline doesn't validate action workflows; test those separately.
 
 ## Task 1 — Check the existing starting state
 
