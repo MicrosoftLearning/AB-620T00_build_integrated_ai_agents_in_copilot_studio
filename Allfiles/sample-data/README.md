@@ -2,7 +2,7 @@
 
 This folder contains the sample data that the labs use. The rows support the **Priya, order 9876, and SKU BLD-100** storyline that the test prompts follow from Lab 2 through Lab 5.
 
-You import these files in [Lab 2, Exercise 0 — Import the Dataverse tables and sample data](../../Instructions/Labs/lab-2-add-workflows-to-agent/exercise-0-setup.md). The additive solution ZIP supplies the four table definitions, not their records. Check for existing records before importing the CSVs, and confirm the column mappings match the table display names.
+You import these files in [Lab 2, Exercise 0 — Import the Dataverse tables and sample data](../../Instructions/Labs/lab-2-add-workflows-to-agent/exercise-0-setup.md), or when starting at a later lab with a cumulative starter ZIP by following [Import the sample Dataverse rows](../../Instructions/Labs/environment-setup/import-sample-data.md). Solution ZIPs supply table definitions, not records. Check for existing records before importing CSVs, confirm the column mappings match the table display names, and don't import rows that are already present.
 
 ## Files
 
@@ -18,4 +18,3 @@ The **Returns** table has no sample data file. The **Create return authorization
 ## Fictitious content
 
 All customer names, email addresses, and orders in these files are fictitious. The email addresses are text values that the agent looks up. The labs don't send email to them.
-
