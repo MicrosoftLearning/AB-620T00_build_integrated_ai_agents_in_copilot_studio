@@ -26,7 +26,7 @@ This exercise should take approximately **35** minutes to complete.
 
 ## Before you start
 
-This exercise assumes you have a **Customer Support Rep Assistant** agent with instructions, skills, memory, and safety configured, plus an empty **Returns** Dataverse table in the preferred solution. Complete [Exercise 0 — Import the Dataverse tables and sample data](exercise-0-setup.md) to check your state, whether you completed Lab 1 or started here with the Lab 2 starter.
+This exercise assumes you have a **Customer Support Rep Assistant** agent with instructions, skills, memory, and safety settings already configured, plus an empty **Returns** Dataverse table in the preferred solution. Complete [Exercise 0 — Import the Dataverse tables and sample data](exercise-0-setup.md) to check your state, whether you completed Lab 1 or started here with the Lab 2 starter.
 
 > [!NOTE]
 > Task 9 uses Copilot Credits.
@@ -44,7 +44,7 @@ Create a new Copilot Studio workflow with an agent-callable trigger. The **When 
 
     The flow designer opens with a **Start** node.
 
-1. Select the **Start** node. In the trigger configuration panel on the right, set **Trigger type** to **When an agent calls the workflow**.
+1. Select the **Start** node. In the trigger configuration panel on the right, set **Trigger type** to **When called by an agent**.
 
     As soon as you select the trigger, a second node — **Respond to the agent** — is added at the end of the flow automatically. Together, the trigger and the response action are what make this a valid workflow.
 
@@ -62,7 +62,7 @@ Rename the flow so the agent knows when to call it. The display name is a primar
 
 Define the four trigger inputs the agent will supply when calling the flow. Each input's name and description tell the agent what to map from the conversation into that field.
 
-1. Select the **When an agent calls the workflow** node again. In the trigger panel, select **+ Add an input** and add each of the following.
+1. Select the **When an agent calls the flow** node again. In the trigger panel, select **+ Add an input** and add each of the following.
 
     | Name | Type | Description |
     |---|---|---|
@@ -80,7 +80,7 @@ Add a step that inserts a row in the **Returns** Dataverse table using the value
 
 **About dynamic content.** Everywhere you fill in a Dataverse field below, don't type the raw text — select the field, then pick the trigger input from the **dynamic content** picker on the right. The picker shows `customerEmail`, `orderId`, `reason`, and `condition` as available outputs from the **When an agent calls the workflow** trigger. Selecting one inserts a token that resolves to the actual value at runtime.
 
-1. Between the **When an agent calls the workflow** node and the **Respond to the agent** node, select the **+** to add a new step.
+1. Between the **When an agent calls the flow** node and the **Respond to the agent** node, select the **+** to add a new step.
 
 1. Search for and select the **Microsoft Dataverse** connector, then select the **Add a new row** action.
 
@@ -168,7 +168,7 @@ Attach the published flow to the agent as a tool. Attaching is what turns a stan
     Creates a return authorization for a customer's order, sends a confirmation email, and returns the authorization number to the agent. Call this when the rep asks to initiate a return.
     ```
     
-1. In the **Workflow details** panel, review the display name, description (it may appear as **Description for Intelligence** in some environments), and the four input parameters. Confirm each maps to the trigger inputs you defined. Select **Save**.
+1. In the **Workflow details** panel, review the display name, description, and the four input parameters. Confirm each maps to the trigger inputs you defined. Select **Save**.
 
 ## Task 9 — Test in Preview
 
