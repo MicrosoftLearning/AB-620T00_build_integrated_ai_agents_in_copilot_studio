@@ -45,7 +45,7 @@ Seed your calendar with two support-ops events the Preview test in Task 4 will r
 
     | Event title | Date | Body / notes |
     |---|---|---|
-    | `Returns policy update — supervisor approval now required over $200` | ~60 days ago | `As of this date, refunds of $200 or more require supervisor approval. The Approve refund request workflow enforces this routing automatically. Refunds under $200 remain rep-approvable.` |
+    | `Returns policy update — supervisor approval now required over $100` | ~60 days ago | `As of this date, refunds over $100 require supervisor approval. The Approve refund request workflow enforces this routing automatically. Refunds of $100 or less are approved automatically.` |
     | `BLD-100 motor defect confirmed — auto-approve returns, waive restocking fee` | ~30 days ago | `Engineering confirmed the motor-shutoff defect on BLD-100 units shipped January through March. Auto-approve returns for units in this window and waive the standard restocking fee. Offer a replacement from later production runs (serial prefix BLD-100-K or later).` |
 
     > [!TIP]
@@ -86,12 +86,12 @@ Review the sources available through the MCP server and add instructions that he
 1. Review the available sources and deselect any that aren't needed for this scenario. Keep the sources the agent needs to search and retrieve relevant workplace context enabled.
 
     > [!NOTE]
-    > By default, Work IQ operates in **read-only** mode. Write operations are only available if a tenant admin has explicitly enabled them in the Microsoft 365 admin center. See [Work IQ in Copilot Studio (preview)](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`. The read-only default is appropriate for this scenario.
+    > Work IQ MCP can expose operations that read or change data. Keep only **Calendar** selected for this scenario and use the instructions below to limit the agent to retrieval. Instructions guide agent behavior; they don't enforce access controls. Tenant permissions and policies remain the security boundary. This exercise tests calendar retrieval only; don't ask Work IQ to create, update, or delete data.
 
 1. Guide the orchestrator from the agent's instructions. On the **Build** tab, in the **Instructions** area, add the following:
 
     ```text
-    Use the Work IQ tool to search the rep's workplace context — calendar events, emails, meetings, chats, and files — for support-ops information: policy-change dates, confirmed product defects, escalation timing, and prior interactions with a customer or about a SKU. Use it when the rep asks when something changed, whether anything on the calendar covers a SKU, when a defect was confirmed, or similar time-anchored or prior-context questions.
+    Use the Work IQ tool only to search the rep's calendar for support-ops information: policy-change dates, confirmed product defects, and escalation timing. Use it when the rep asks when something changed, whether anything on the calendar covers a SKU, when a defect was confirmed, or similar time-anchored questions. Retrieve information only. Don't create, update, or delete calendar events or other data.
     ```
 
     > [!NOTE]
@@ -114,7 +114,7 @@ Test the MCP tool through the agent's **Preview** tab. Two rep-framed prompts �
     Priya on order 9876 is returning a BLD-100 blender because the motor keeps shutting off after a few minutes. Before I authorize the return, is there anything on my calendar about a defect on this SKU?
     ```
 
-    Confirm the agent invokes a tool from the **Work IQ** MCP server, retrieves the `BLD-100 motor defect confirmed` calendar event, and grounds its answer in the event body — including the guidance to auto-approve and waive the restocking fee. If prompted, allow the Work IQ MCP to connect and use services by selecting **Allow**.
+    Confirm the agent invokes a tool from the **Work IQ** MCP server, retrieves the `BLD-100 motor defect confirmed` calendar event, and grounds its answer in the event body — including the guidance to auto-approve and waive the restocking fee. This prompt checks the calendar only; it doesn't ask the agent to authorize a return or send email. If prompted, allow the Work IQ MCP to connect and use services by selecting **Allow**.
 
 1. Send the second prompt:
 
@@ -122,7 +122,7 @@ Test the MCP tool through the agent's **Preview** tab. Two rep-framed prompts �
     Priya's refund on order 9876 would be about $340. What's our current policy — can I approve that myself, or does it need supervisor sign-off? Check the calendar for our latest policy change.
     ```
 
-    Confirm the agent retrieves the `Returns policy update` calendar event and answers based on the event body: refunds of $200 or more require supervisor approval, which the **Approve refund request** workflow enforces.
+    Confirm the agent retrieves the `Returns policy update` calendar event and answers based on the event body: refunds over $100 require supervisor approval, which the **Approve refund request** workflow enforces.
 
 If either prompt returns "no relevant results found" and you've already waited for indexing, tighten the server-level description in Task 3 so its wording more directly matches the prompt.
 

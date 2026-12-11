@@ -20,9 +20,9 @@ If all the rows are present, skip the import. If a table contains *some* sample 
 
 ## Import any missing rows
 
-You need permission to import data into the environment. For each table that has **none** of its sample rows:
+You need the **Environment Maker** security role to import data into the environment. For each table that has **none** of its sample rows:
 
-1. Open the table and select **Import** > **Import data from Excel**. If prompted to select a table, select the *existing* table and then **Next**. If this command isn't available, in Power Apps select **Tables** > **Import** > **Import data with Dataflows** > **Text/CSV** and choose the same existing table.
+1. Open the table and select **Import** > **Import data from Excel**. If prompted to select a table, select the *existing* table and then **Next**. If this command isn't available, in Power Apps select **Tables** > **Import** > **Import data**, choose **Text/CSV**, and select the same existing table.
 
 1. Select **Upload** and choose the matching CSV: `orders.csv` for **Orders**, `customer-records.csv` for **Customer Records**, or `products.csv` for **Products**.
 

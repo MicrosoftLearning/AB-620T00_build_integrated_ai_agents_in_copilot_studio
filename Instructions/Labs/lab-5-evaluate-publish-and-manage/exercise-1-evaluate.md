@@ -13,11 +13,11 @@ lab:
 
 In this lab, you evaluate, publish, and monitor the full multi-agent **Customer Support Rep Assistant** solution. The starting state is a complete multi-agent solution — an orchestrator plus one connected specialist agent (**Fulfillment agent**), with all skills, memory, safety, workflows, Dataverse tools, MCP and connector tools, and routing configured in the previous labs. By the end of this lab, you'll have evaluated the agent, published it to a rep-facing channel, and reviewed its usage in monitoring.
 
-Evaluation is the moment you stop trusting vibes and start trusting numbers. In this exercise, you run a **curated 15-item test set** against the Customer Support Rep Assistant using Copilot Studio's built-in evaluation feature and interpret the results.
+Evaluation gives you a repeatable way to check an agent's behavior against a fixed set of conversations. In this exercise, you run a **curated 9-item read-only baseline test set** against the Customer Support Rep Assistant using Copilot Studio's built-in evaluation feature and interpret the results. The prompts are designed to check information retrieval, scope, and response quality without explicitly requesting action workflows, email, or approvals. The agent still has action tools, so use the isolated environment and controlled recipients from Exercise 0, and review the run for unexpected tool calls. Test action workflows separately.
 
 You will complete the following tasks:
 
-- Review the curated 15-item test set.
+- Review the curated 9-item read-only baseline test set.
 - Configure and run the evaluation.
 - Review the aggregate score and per-item outcomes.
 - Optionally compare a candidate model in Preview.
@@ -32,23 +32,19 @@ This exercise assumes you have the full multi-agent **Customer Support Rep Assis
 You also need the [eval-test-set.csv](assets/eval-test-set.csv) file. If it opens in the browser, press **Ctrl+S** to save it to your computer.
 
 > [!NOTE]
-> This exercise is the single most Copilot-Credits-intensive activity in this lab. Run the 15-item evaluation once. The optional candidate-model comparison uses six Preview prompts and consumes additional credits; for ILT delivery, consider a shared demonstration.
+> This exercise is the single most Copilot-Credits-intensive activity in this lab. Run the 9-item evaluation once. The optional candidate-model comparison uses six Preview prompts and consumes additional credits; for ILT delivery, consider a shared demonstration.
 
 ## Task 1 — Review the test set
 
-Open the curated test set and review its coverage. A useful evaluation set spans the shapes of prompt the agent handles — knowledge questions, workflow-invoking requests, delegation-triggering requests, and scope refusals — so a single run tells you which parts of the design are working and which need tuning.
+Open the curated test set and review its coverage. This read-only baseline checks information retrieval, scope, prompt handling, and response quality without invoking action workflows.
 
-1. Open the provided [`assets/eval-test-set.csv`](assets/eval-test-set.csv) file. It contains 15 rows covering a range of sample conversations that test different aspects of the agent's functionality:
+1. Open the provided [`assets/eval-test-set.csv`](assets/eval-test-set.csv) file. It contains 9 rows covering sample conversations that test different aspects of the agent's read-only behavior:
 
-    - Product-info questions (answered by the orchestrator directly from its Orders and Customer Records tools).
-    - Return authorizations (handled by the orchestrator via the **Create return authorization** workflow).
-    - Refund approvals above and below the $100 threshold (HITL path).
-    - Replacement-shipment requests (delegated to the Fulfillment agent → **Create shipment request** workflow).
-    - Combined return + replacement flows (multi-step: orchestrator authorizes the return, then delegates the shipment to Fulfillment).
-    - Scope refusals (out-of-scope prompts the agent should refuse).
-    - Ambiguous prompts to stress-test the priority rules.
+    - Product questions that use Dataverse lookups and delegation to Fulfillment.
+    - A Work IQ calendar lookup and skill-driven questions.
+    - Scope refusals, prompt-injection handling, and an ambiguous policy question.
 
-1. Confirm each row has: `conversationNumber`, `question`, `response`.
+1. Confirm each row has: `conversationNumber`, `question`, `response`. The **General quality** method doesn't compare the agent's answer with the `response` column. Use that column as a reference when you review each item in Task 3.
 
 ## Task 2 — Create an evaluation and configure a test set
 
@@ -64,7 +60,7 @@ Create the evaluation and upload the test set. Copilot Studio runs each conversa
 
 1. Upload `assets/eval-test-set.csv`.
 
-1. Name the evaluation `End-to-end evaluation`.
+1. Name the evaluation `Read-only baseline evaluation`.
 
 1. The **General quality** evaluation method is selected as the current default method. In this mode, the evaluation uses AI to evaluate the agent against foundational quality standards like relevance and completeness.
 
@@ -76,7 +72,7 @@ Create the evaluation and upload the test set. Copilot Studio runs each conversa
 
 1. Select **Save** to save the profile and connection.
 
-1. Select **Run** to run the evaluation using the test set. The evaluation processes each conversation in the test set. This process might take several minutes.
+1. Select **Run** to run the evaluation using the 9-item test set. The evaluation processes each conversation. This process might take several minutes.
 
 ## Task 3 — Review results
 
@@ -85,6 +81,8 @@ Review the results Copilot Studio surfaces once the run completes. The aggregate
 1. After the run completes, review the evaluation results. If you navigated away, return to **Evaluate** and select the completed run.
 
 1. Review the aggregate score.
+
+1. Open the individual items and compare each answer with the reference in the `response` column. Record your observations in `assets/eval-notes.md` and note which items need a fix.
 
 ## (Optional) Task 4 — Compare a candidate model in Preview
 
@@ -115,7 +113,7 @@ Use a few read-only questions from the test set to see how a different model res
 
     - **Delegation to Fulfillment fired when it shouldn't have** — the delegation description is too broad. Tighten the wording of the **delegation description** on the Fulfillment connected-agent registration on the orchestrator. This is the description you write when you register the Fulfillment agent as a connected agent (see [Lab 4 Exercise 3 Task 1](../lab-4-configure-multi-agent-solution/exercise-3-connect-and-test.md) for the field's location).
     - **Delegation to Fulfillment failed to fire when it should have** — the routing signal is too weak. Tighten the delegation bullet in the orchestrator's **Instructions** under the Scope section. This is the bullet added to reinforce delegation in the orchestrator's own instructions (see [Lab 4 Exercise 3 Task 2](../lab-4-configure-multi-agent-solution/exercise-3-connect-and-test.md) for where this bullet lives).
-    - **Workflow was called with malformed inputs** — tighten the workflow's tool description and the corresponding **Scope** bullet in the calling agent's instructions so the agent knows which fields to populate.
+    - **A separate action-workflow test found malformed inputs** — tighten the workflow's tool description and the corresponding **Scope** bullet in the calling agent's instructions so the agent knows which fields to populate. The baseline set isn't designed to test workflow inputs; use a separate action-workflow test.
     - **Scope refusals fired when they shouldn't have — or didn't fire when they should** — revisit the orchestrator's **Boundaries** section and its safety configuration.
 
 1. Log observations in `assets/eval-notes.md`. Keep your baseline and any optional candidate-model observations for future tuning.
@@ -127,4 +125,4 @@ Use a few read-only questions from the test set to see how a different model res
 
 1. Apply the "Fix now" changes. Don't re-run the full evaluation — validate against 2–3 targeted Preview prompts instead.
 
-You've run a multi-item evaluation against the full multi-agent solution, reviewed both the aggregate score and the per-item outcomes, and separated the cheap tuning changes from the deeper architecture questions. If you tried a candidate model, you've restored the original model before publishing. In the next exercise, you publish the agent and deploy it to end-user surfaces so reps can use it.
+You've run a read-only baseline evaluation against the multi-agent solution, reviewed both the aggregate score and the per-item outcomes, and separated tuning changes from deeper architecture questions. The baseline doesn't validate action workflows. If you tried a candidate model, you've restored the original model before publishing. In the next exercise, you publish the agent and deploy it to end-user surfaces so reps can use it.

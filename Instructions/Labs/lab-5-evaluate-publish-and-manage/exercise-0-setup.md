@@ -28,7 +28,7 @@ You need access to Copilot Studio in an environment with Dataverse, permission t
 If you completed [the previous lab](../lab-4-configure-multi-agent-solution/exercise-3-connect-and-test.md) in this environment, **keep that solution**. Don't import an unmanaged starter over existing work: it can overwrite customizations. For a fresh start, use an environment without a **Customer Support Rep Assistant** solution. The starter contains the agents, tools, workflows, and table definitions, **not** sample rows.
 
 > [!IMPORTANT]
-> The evaluation in Exercise 1 includes requests that can create returns, trigger approvals, or send email. Use an isolated test environment and approved recipients. Check the target configuration before running it.
+> The supplied evaluation test set is designed with read-only prompts and doesn't explicitly request workflow actions or email. The agent still has action tools and can select them, so use an isolated environment and controlled email and approval recipients. The baseline doesn't validate action workflows; test those separately.
 
 ## Task 1 — Check the existing starting state
 
@@ -54,7 +54,7 @@ Import the cumulative Lab 5 starter only if you don't already have the multi-age
 
 ## Task 3 — Check data, tools, and notification safety
 
-Check the imported multi-agent state and connections before running the 15-item evaluation.
+Check the imported multi-agent state and connections before running the 9-item baseline evaluation.
 
 1. Follow [Import the sample Dataverse rows](../environment-setup/import-sample-data.md). Check for seven **Orders**, five **Customer Records**, and six **Products** rows; import only missing sets of rows.
 
@@ -62,6 +62,6 @@ Check the imported multi-agent state and connections before running the 15-item 
 
 1. Open each imported workflow and check its connections, Dataverse environment and table selections, and approval or email recipients. In particular, check that **Create shipment request** uses the **Shipment Email Recipient** variable and that its value is an approved test mailbox in this environment. If the import didn't prompt for a value, set one in the target solution and confirm it is effective before enabling or invoking the flow. Reconnect, save, and publish changes as needed.
 
-1. Confirm order **9876**, customer `priya@contoso.com`, and SKU **BLD-100** are present. Verify routing to Fulfillment with a safe Preview question before running action cases. If a necessary component or connection cannot be restored, stop and ask your instructor or complete the earlier labs in sequence.
+1. Confirm order **9876**, customer `priya@contoso.com`, and SKU **BLD-100** are present. Verify routing to Fulfillment with a read-only Preview question before running the baseline evaluation. If a necessary component or connection cannot be restored, stop and ask your instructor or complete the earlier labs in sequence.
 
 You've prepared the multi-agent solution, sample data, and safe recipient for this lab. In the next exercise, you evaluate the agent.
