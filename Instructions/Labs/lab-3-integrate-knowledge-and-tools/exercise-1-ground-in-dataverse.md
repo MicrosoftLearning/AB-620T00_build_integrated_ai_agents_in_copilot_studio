@@ -47,6 +47,8 @@ Add a Microsoft Dataverse tool that allows the **Customer Support Rep Assistant*
 
 1. In the **Tools** list, select **List rows from selected environment** to open its settings.
 
+1. Set the tool name to **List orders**.
+
 1. On the **Inputs** tab, configure the following inputs:
 
     | Input | Setting | Value |
@@ -67,6 +69,8 @@ Add a Microsoft Dataverse tool that allows the **Customer Support Rep Assistant*
 Add a second Dataverse tool for the **Customer Records** table, using the same steps as Task 1. Two well-described tables give the agent enough structured data to answer most of the rep-facing scenarios in the rest of the labs.
 
 1. Repeat the steps in Task 1, and select the **Customer Records** table instead of the **Orders** table.
+
+1. Set the tool name to **List customer records**.
 
 1. In **Description for AI**, enter:
 

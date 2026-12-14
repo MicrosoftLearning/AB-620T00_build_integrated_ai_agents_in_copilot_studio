@@ -58,7 +58,7 @@ Check the target state before invoking an imported workflow or adding the new to
 
 1. Follow [Import the sample Dataverse rows](../environment-setup/import-sample-data.md) to import any missing sample rows. Verify that the Dataverse tables contain seven **Orders**, five **Customer Records**, and six **Products** rows; import only missing sets of rows. Don't reimport data that's already present. The **Returns** table can be empty.
 
-1. Open the **Customer Support Rep Assistant** agent. Confirm that its instructions, `product-troubleshooting` and `faq-lookup` skills, memory, safety settings, and both `Create return authorization` and `Approve refund request` workflows are attached as tools.
+1. Open the **Customer Support Rep Assistant** agent. Confirm that its instructions, `product-troubleshooting` and `faq-lookup` skills, memory, safety settings, and both **Create return authorization** and **Approve refund request** workflows are attached as tools.
 
 1. Open each imported workflow and confirm the connections belong to your target account, Dataverse actions use the current account connection and the **Returns** table, email or approval recipients are approved for testing. Reconnect, save, and publish changes as needed **before** running either workflow.
 

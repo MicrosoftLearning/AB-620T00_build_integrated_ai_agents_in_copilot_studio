@@ -30,7 +30,7 @@ This exercise builds directly on the previous exercise in this lab. Complete [Ex
 
 ## Task 1 — Create the workflow
 
-Create a new Copilot Studio workflow with an agent-callable trigger. This is the same starting shape as the workflows in the prior lab — the **When an agent calls the workflow** trigger is what makes the workflow discoverable to any agent (orchestrator or specialist) as a tool.
+Create a new Copilot Studio workflow with an agent-callable trigger. This is the same starting shape as the workflows in the prior lab — the **When an agent called by an agent** trigger is what makes the workflow discoverable to any agent (orchestrator or specialist) as a tool.
 
 1. In [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`, from the left navigation, select **Workflows**.
 
@@ -38,7 +38,7 @@ Create a new Copilot Studio workflow with an agent-callable trigger. This is the
 
     The flow designer opens with a **Start** node.
 
-1. Select the **Start** node. In the trigger configuration panel on the right, set **Trigger type** to **When an agent calls the workflow**.
+1. Select the **Start** node. In the trigger configuration panel on the right, set **Trigger type** to **When an agent called by an agent**.
 
     A **Respond to the agent** node is added at the end of the flow automatically.
 
@@ -56,7 +56,7 @@ Rename the flow so the specialist agent knows what it does. The display name is 
 
 Define the five trigger inputs the specialist supplies at call time. Two of them (`serialPrefix` and `notes`) are optional so the specialist can still call the flow when the rep hasn't given it those details.
 
-1. Select the **When an agent calls the workflow** node. In the trigger panel, select **+ Add an input** and add each of the following.
+1. Select the **When an agent calls the flow** node. In the trigger panel, select **+ Add an input** and add each of the following.
 
     | Name | Type | Description |
     |---|---|---|
