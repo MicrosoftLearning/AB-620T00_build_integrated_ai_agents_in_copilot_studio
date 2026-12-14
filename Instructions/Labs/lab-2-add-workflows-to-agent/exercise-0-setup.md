@@ -59,7 +59,7 @@ Download one solution ZIP for the route you chose and the files that supply miss
 
 Import the solution you chose if your agent or tables are missing. If you imported the additive package, add its tables to your existing agent solution. The complete starter already includes both the agent and tables.
 
-1. In Copilot Studio, make sure you're in the correct environment. Select the ellipsis (**...**) next to your account name, and then select **Solutions**.
+1. In [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`, make sure you're in the correct environment. Select the ellipsis (**...**) next to your account name, and then select **Solutions**.
 
    > [!NOTE]
    > If **Solutions** reroutes you to the classic Power Apps experience, select the ellipsis (**...**) next to your account name and select **Solutions** again.
@@ -72,7 +72,7 @@ Import the solution you chose if your agent or tables are missing. If you import
 
 1. Confirm the tables appear in your agent solution. Their columns use the `sup` publisher prefix.
 
-1. Set **Customer Support Rep Assistant** as your preferred solution if it isn't already. On the **Solutions** page, select **Set preferred solution** on the command bar, choose **Customer Support Rep Assistant (sup)**, and select **Apply**.
+1. Set **Customer Support Rep Assistant** as your preferred solution if it isn't already. On the **Solutions** page, select **Set preferred solution** on the command bar, choose **Customer Support Rep Assistant (sup)**, and then select **Apply**.
 
 ## Task 3 — Import the sample data
 

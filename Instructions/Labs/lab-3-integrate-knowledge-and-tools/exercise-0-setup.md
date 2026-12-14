@@ -33,31 +33,34 @@ Check for the agent and its return and refund workflows before downloading a ZIP
 
 1. In **Solutions**, open **Customer Support Rep Assistant** if it already exists. Confirm the agent has its instructions and both `product-troubleshooting` and `faq-lookup` skills.
 
-1. Confirm **Create return authorization** and **Approve refund request** are in the solution and attached to the agent as tools. Check that **Returns**, **Orders**, **Customer Records**, and **Products** exist.
+1. Confirm `Create return authorization` and `Approve refund request` are in the solution and attached to the agent as tools. Check that **Returns**, **Orders**, **Customer Records**, and **Products** exist.
 
 1. If all components are present, skip Task 2. If the solution is incomplete, resolve it or use a clean environment rather than importing a starter over it. The [manual table fallback](../environment-setup/dataverse-manual-provisioning.md) cannot restore missing agents or workflows.
 
 ## Task 2 — Import the starter when starting here
 
-Import the cumulative Lab 3 starter only if you don't already have the agent and workflows.
+Import the cumulative Lab 3 starter only if you don't already have the configured agent and the return authorization, and refund request workflows.
 
 1. Download [lab-3-starter.zip](../environment-setup/starter-solutions/lab-3-starter.zip) without extracting or modifying it.
 
 1. In [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`, select the environment you prepared, open the ellipsis (**...**) next to your account name, and select **Solutions**.
 
+   > [!NOTE]
+   > If **Solutions** reroutes you to the classic Power Apps experience, select the ellipsis (**...**) next to your account name and select **Solutions** again.
+
 1. Select **Import solution**, choose the downloaded ZIP, and select **Next**. If prompted, select or create connections for this environment. Review missing dependencies and select **Import**. Wait for completion; if it fails, review the import log before continuing.
 
-1. Open **Customer Support Rep Assistant** and select **Publish all customizations**. If necessary, on the **Solutions** page select **Set preferred solution** on the command bar and choose **Customer Support Rep Assistant**.
+1. Set **Customer Support Rep Assistant** as your preferred solution if it isn't already. On the **Solutions** page, select **Set preferred solution** on the command bar, choose **Customer Support Rep Assistant (sup)**, and then select **Apply**.
 
 ## Task 3 — Check data and connections
 
 Check the target state before invoking an imported workflow or adding the new tools.
 
-1. Follow [Import the sample Dataverse rows](../environment-setup/import-sample-data.md). Check for seven **Orders**, five **Customer Records**, and six **Products** rows; import only missing sets of rows. **Returns** can start empty.
+1. Follow [Import the sample Dataverse rows](../environment-setup/import-sample-data.md) to import any missing sample rows. Verify that the Dataverse tables contain seven **Orders**, five **Customer Records**, and six **Products** rows; import only missing sets of rows. Don't reimport data that's already present. The **Returns** table can be empty.
 
-1. Confirm the imported agent still has its instructions, skills, memory, and safety settings, and both return and refund workflows are attached as tools.
+1. Open the **Customer Support Rep Assistant** agent. Confirm that its instructions, `product-troubleshooting` and `faq-lookup` skills, memory, safety settings, and both `Create return authorization` and `Approve refund request` workflows are attached as tools.
 
-1. Open each imported workflow and confirm the connections belong to your target environment, Dataverse actions use the current environment and **Returns** table, and email or approval recipients are approved for testing. Reconnect, save, and publish changes as needed **before** running either workflow.
+1. Open each imported workflow and confirm the connections belong to your target account, Dataverse actions use the current account connection and the **Returns** table, email or approval recipients are approved for testing. Reconnect, save, and publish changes as needed **before** running either workflow.
 
 1. Confirm order **9876** and customer `priya@contoso.com` exist. If the package or a required connection doesn't work in this environment, stop and ask your instructor or complete the earlier labs in sequence; don't treat a failed import as a ready starting state.
 
