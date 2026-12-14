@@ -64,7 +64,7 @@ Import the solution you chose if your agent or tables are missing. If you import
    > [!NOTE]
    > If **Solutions** reroutes you to the classic Power Apps experience, select the ellipsis (**...**) next to your account name and select **Solutions** again.
 
-1. If your agent and all four tables already exist, skip the import and go to Task 3. Otherwise, on the command bar, select **Import solution**, choose the ZIP from Task 1, and select **Next**. If prompted, select or create connections for this environment, enter any required target values, and select **Import**. Wait for the import to complete. If it fails, review the import log before continuing.
+1. If your agent and all four tables already exist, skip the import and go to Task 3. Otherwise, on the command bar, select **Import solution**, choose the ZIP from Task 1, and select **Next** > **Next**. If prompted, select or create connections for this environment, enter any required target values, and select **Import**. Wait for the import to complete. If it fails, review the import log before continuing.
 
 1. In **Solutions**, confirm **AB-620 Additive Components** is present if you used the additive ZIP, or **Customer Support Rep Assistant** if you used the complete starter. Open **Customer Support Rep Assistant** and confirm the agent is present.
 

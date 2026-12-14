@@ -48,7 +48,7 @@ Import the cumulative Lab 3 starter only if you don't already have the configure
    > [!NOTE]
    > If **Solutions** reroutes you to the classic Power Apps experience, select the ellipsis (**...**) next to your account name and select **Solutions** again.
 
-1. Select **Import solution**, choose the downloaded ZIP, and select **Next**. If prompted, select or create connections for this environment. Review missing dependencies and select **Import**. Wait for completion; if it fails, review the import log before continuing.
+1. Select **Import solution**, choose the downloaded ZIP, and select **Next** > **Next**. If prompted, select or create connections for this environment. Review missing dependencies and select **Import**. Wait for completion; if it fails, review the import log before continuing.
 
 1. Set **Customer Support Rep Assistant** as your preferred solution if it isn't already. On the **Solutions** page, select **Set preferred solution** on the command bar, choose **Customer Support Rep Assistant (sup)**, and then select **Apply**.
 
