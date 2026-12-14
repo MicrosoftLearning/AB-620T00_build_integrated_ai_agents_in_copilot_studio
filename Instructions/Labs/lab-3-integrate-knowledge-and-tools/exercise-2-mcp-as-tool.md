@@ -81,14 +81,14 @@ Register the Work IQ MCP server as a tool on the agent. Copilot Studio contacts 
 
 Review the sources available through the MCP server and add instructions that help the agent decide when to use Work IQ. Unlike a connector where you configure an individual action, Work IQ provides access to multiple Microsoft 365 sources. You can choose which sources are available to the agent and use the agent instructions to guide when it should use Work IQ for a given question.
 
-1. In the **Edit tool** dialog, review the **Sources** section. Each row shows a service Work IQ can use — such as **SharePoint**, **OneDrive**, **Outlook mail**, **Teams**, **Calendar**, and **People** — along with its access level and a short description of its capabilities.
+1. Select **Work IQ** from the list of tools. In the **Edit tool** dialog, review the **Sources** section. Each row shows a service Work IQ can use — such as **SharePoint**, **OneDrive**, **Outlook mail**, **Teams**, **Calendar**, and **People** — along with its access level and a short description of its capabilities.
 
 1. Review the available sources and deselect any that aren't needed for this scenario. Keep the sources the agent needs to search and retrieve relevant workplace context enabled.
 
     > [!NOTE]
     > By default, Work IQ operates in **read-only** mode. Write operations are only available if a tenant admin has explicitly enabled them in the Microsoft 365 admin center. See [Work IQ in Copilot Studio (preview)](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`. The read-only default is appropriate for this scenario.
 
-1. Guide the orchestrator from the agent's instructions. On the **Build** tab, in the **Instructions** area, add the following:
+1. Guide the orchestrator from the agent's instructions. On the **Build** tab, in the **Instructions** area, within the existing **Scope** section, add the following:
 
     ```text
     Use the Work IQ tool to search the rep's workplace context — calendar events, emails, meetings, chats, and files — for support-ops information: policy-change dates, confirmed product defects, escalation timing, and prior interactions with a customer or about a SKU. Use it when the rep asks when something changed, whether anything on the calendar covers a SKU, when a defect was confirmed, or similar time-anchored or prior-context questions.
