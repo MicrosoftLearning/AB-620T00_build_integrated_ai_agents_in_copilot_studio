@@ -48,7 +48,7 @@ Import the cumulative Lab 5 starter only if you don't already have the multi-age
 
 1. In [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`, select the environment you prepared, open the ellipsis (**...**) next to your account name, and select **Solutions**.
 
-1. Select **Import solution**, choose the downloaded ZIP, and select **Next** > **Next**. If prompted for **Shipment Email Recipient**, enter an approved test mailbox in **your** tenant; do not use a customer address. Select or create connections for this environment, review missing dependencies, and select **Import**. Wait for completion; if it fails, review the import log before continuing.
+1. Select **Import solution**, choose the downloaded ZIP, and select **Next** > **Next**. If prompted to enter a value for **Shipment Email Recipient**, enter an approved test email address; do not use a customer address. Select or create connections for this environment, review missing dependencies, and select **Import**. Wait for completion; if it fails, review the import log before continuing.
 
 1. Open **Customer Support Rep Assistant** and select **Publish all customizations**. If necessary, on the **Solutions** page select **Set preferred solution** on the command bar and choose **Customer Support Rep Assistant (sup)**.
 

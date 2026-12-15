@@ -11,7 +11,7 @@ lab:
 
 # Add an MCP server as an agent tool
 
-A **Model Context Protocol (MCP) tool** attaches an entire MCP server to your agent as a tool your agent can invoke as needed. The server publishes a suite of discoverable, self-describing capabilities, and the agent picks from them based on the rep's intent. In this exercise, you register the **Work IQ (preview)** MCP server — Microsoft's intelligence layer that unifies cross-source workplace context (emails, meetings, chats, and files) behind a single MCP endpoint — so the agent can look up support-ops information the rep has on their calendar, like when a policy changed or when a product defect was confirmed.
+A **Model Context Protocol (MCP) tool** attaches an entire MCP server to your agent as a tool your agent can invoke as needed. The server publishes a suite of discoverable, self-describing capabilities, and the agent picks from them based on the rep's intent. In this exercise, you register the **Work IQ** MCP server — Microsoft's intelligence layer that unifies cross-source workplace context (emails, meetings, chats, and files) behind a single MCP endpoint — so the agent can look up support-ops information the rep has on their calendar, like when a policy changed or when a product defect was confirmed.
 
 You will complete the following tasks:
 
@@ -27,10 +27,10 @@ This exercise should take approximately **20** minutes to complete.
 This exercise builds directly on the previous exercise in this lab. Complete [Exercise 1 — Connect an agent to Dataverse data](exercise-1-ground-in-dataverse.md) first. You also need:
 
 - A tenant admin has enabled Work IQ for your Microsoft 365 tenant. See [Enable your tenant for Work IQ](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/enable-work-iq) at `https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/enable-work-iq` if it hasn't been enabled yet.
-- Awareness that Work IQ is a **preview feature**. Its capabilities and the specific tools it publishes may evolve. If Work IQ isn't available in the Add-a-tool picker in your tenant, you can register any of the other built-in MCP servers instead — the pattern in Tasks 2 through 4 is the same, though you may need to adjust the seed step in Task 1 to fit whichever server you pick.
+- If Work IQ isn't available in the Add-a-tool picker in your tenant, you can register any of the other built-in MCP servers instead — the pattern in Tasks 2 through 4 is the same, though you may need to adjust the seed step in Task 1 to fit whichever server you pick.
 
 > [!NOTE]
-> Task 4 uses Copilot Credits. Work IQ is powered by the GitHub Copilot harness and uses usage-based billing per [Work IQ in Copilot Studio (preview)](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`.
+> Task 4 uses Copilot Credits. Work IQ is powered by the GitHub Copilot harness and uses usage-based billing per [Work IQ in Copilot Studio (Microsoft Copilot)](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`.
 
 > [!NOTE]
 > **Why MCP for this, and not a connector or a knowledge source?** Copilot Studio has three ways to integrate an agent with an external system. **Knowledge sources** ground the agent's generative answers with read-only retrieval — for example a Dataverse table or a SharePoint site connected as a knowledge source. **Connector-based tools** expose a single action from a Microsoft-managed connector, with a hand-written description that gives you tight control over when the agent invokes it. **MCP-based tools** expose a suite of discoverable tools that a server publishes with its own names and descriptions; the maker's control lever is the server-level description that decides when the agent reaches for this MCP at all. Microsoft's guidance ([Use agent tools to extend, automate, and enhance your agents](https://learn.microsoft.com/microsoft-copilot-studio/guidance/agent-tools#integrate-agent-tools-by-using-mcp) at `https://learn.microsoft.com/microsoft-copilot-studio/guidance/agent-tools#integrate-agent-tools-by-using-mcp`) is that MCP is a good fit for **standardized, centrally managed, discoverable** tool suites; connectors are a better fit when you want tight control over a single action. Work IQ fits the MCP pattern: cross-source retrieval spanning email, meetings, chats, and files is much closer to "expose a suite of tools" than "expose one hand-written action."
@@ -64,14 +64,14 @@ Register the Work IQ MCP server as a tool on the agent. Copilot Studio contacts 
 
 1. In the **Add a tool** dialog, select the **Model Context Protocol (MCP)** filter.
 
-1. Select **Work IQ (preview)** from the list of available MCP servers.
+1. Select **Work IQ** from the list of available MCP servers.
 
     > [!NOTE]
-    > **Work IQ** is a built-in Microsoft-provided MCP server. You don't provide a server URL, credentials, or authentication details — Copilot Studio handles those for built-in MCP servers. To register a non-built-in MCP server (one hosted at your own URL), you'd use the **+ Add** button at the top of the same dialog. That flow is documented at [Add a Model Context Protocol (MCP) server to your agent as a tool (preview)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/tools-add-mcp-server) at `https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/tools-add-mcp-server` and follows the same shape, just with URL and auth fields.
+    > **Work IQ** is a built-in Microsoft-provided MCP server. You don't provide a server URL, credentials, or authentication details — Copilot Studio handles those for built-in MCP servers. To register a non-built-in MCP server (one hosted at your own URL), you'd use the **+ Add** button at the top of the same dialog. That flow is documented at [Add a Model Context Protocol (MCP) server to your agent as a tool (Microsoft Copilot) (preview)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/tools-add-mcp-server) at `https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/tools-add-mcp-server` and follows the same shape, just with URL and auth fields.
 
 1. Select **+ Add**.
 
-1. Select **Work IQ (preview)** from **Tools**.
+1. Select **Work IQ** from **Tools**.
 
 1. In the **Select a connection** dialog, expand the **Connection** dropdown and select **Create New Connection**. Select **Create**, sign in with the same tenant account you used to create the calendar events in Task 1, and complete consent. The first time a given account uses any connector or MCP in an environment, Power Automate prompts for consent and creates a named connection; subsequent uses of the same connector reuse it silently.
 
@@ -86,7 +86,7 @@ Review the sources available through the MCP server and add instructions that he
 1. Review the available sources and deselect any that aren't needed for this scenario. Keep the sources the agent needs to search and retrieve relevant workplace context enabled.
 
     > [!NOTE]
-    > By default, Work IQ operates in **read-only** mode. Write operations are only available if a tenant admin has explicitly enabled them in the Microsoft 365 admin center. See [Work IQ in Copilot Studio (preview)](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`. The read-only default is appropriate for this scenario.
+    > By default, Work IQ operates in **read-only** mode. Write operations are only available if a tenant admin has explicitly enabled them in the Microsoft 365 admin center. See [Work IQ in Copilot Studio (Microsoft Copilot))](https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq) at `https://learn.microsoft.com/microsoft-copilot-studio/add-work-iq`. The read-only default is appropriate for this scenario.
 
 1. Guide the orchestrator from the agent's instructions. On the **Build** tab, in the **Instructions** area, within the existing **Scope** section, add the following:
 
@@ -129,4 +129,4 @@ If either prompt returns "no relevant results found" and you've already waited f
 > [!NOTE]
 > **You can swap or extend this MCP tool.** The Add-a-tool picker includes several Microsoft-provided MCP servers alongside Work IQ. To swap, remove the Work IQ tool and add an alternate MCP from the same picker, updating the server-level description in Task 3 to match. You can also *add* a second MCP alongside Work IQ. If you do, tighten each server-level description so the orchestrator can tell them apart — otherwise both will match the same rep prompts and routing becomes noisy.
 
-You've registered a preview MCP server, scoped which of its sources the agent can access, and validated that the orchestrator picks up support-ops context from your calendar when the rep asks about it. In the next exercise, you add a connector operation as a tool and see how the two integration primitives — connector-based and MCP-based — work together in a multi-tool test.
+You've registered a MCP server, scoped which of its sources the agent can access, and validated that the orchestrator picks up support-ops context from your calendar when the rep asks about it. In the next exercise, you add a connector operation as a tool and see how the two integration primitives — connector-based and MCP-based — work together in a multi-tool test.
