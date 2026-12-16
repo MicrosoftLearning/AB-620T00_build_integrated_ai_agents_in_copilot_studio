@@ -124,7 +124,7 @@ Run one multi-tool prompt that exercises the full multi-agent solution end-to-en
 1. Enter the following prompt and select **Send**:
 
     ```text
-    Priya on order 9876 is returning her BLD-100 blender — the motor keeps shutting off after a few minutes. She'd like a replacement. Authorize the return for a $340 refund, and get her a replacement shipped. Use <your-tenant-email> for both the customer email and the warehouse notification for testing.
+    PPriya on order 9876 is returning her BLD-100 blender—the motor keeps shutting off after a few minutes. She'd like a replacement. Authorize the return and request a replacement shipment, not a monetary refund. Use <your-tenant-email> for both the customer email and the warehouse notification for testing.
     ```
 
     Replace `<your-tenant-email>` with the email address of the tenant account you're using for the lab.
@@ -138,5 +138,7 @@ Run one multi-tool prompt that exercises the full multi-agent solution end-to-en
     - Fulfillment agent calls **Create shipment request** — returns a shipment ID and ETA.
     - Orchestrator summarizes back to the rep with the return authorization number and the shipment ID + ETA.
     - You receive two emails at the tenant address: the return-authorization confirmation (sent to the customer) and the warehouse shipment-request notification.
+
+  
 
 You've configured a single connected agent for a legitimately cross-functional domain, wired routing through both the delegation description and the orchestrator instructions, enriched a reusable skill with agent-agnostic triage outcomes, and validated the full multi-agent flow end-to-end. The Customer Support Rep Assistant now delegates warehouse operations correctly and keeps returns and refunds in its own lane.

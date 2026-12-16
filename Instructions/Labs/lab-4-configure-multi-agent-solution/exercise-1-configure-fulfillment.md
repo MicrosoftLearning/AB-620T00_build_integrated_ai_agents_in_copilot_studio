@@ -25,7 +25,7 @@ This exercise should take approximately **20** minutes to complete.
 
 ## Before you start
 
-This exercise assumes you have the **Customer Support Rep Assistant** orchestrator in your preferred solution, plus the **Products** Dataverse table with its sample data. To reach this starting state, complete [Lab 3](../lab-3-integrate-knowledge-and-tools/exercise-1-ground-in-dataverse.md). You imported the **Products** table definition and its sample data in [Lab 2, Exercise 0 — Import the Dataverse tables and sample data](../lab-2-add-workflows-to-agent/exercise-0-setup.md).
+This exercise assumes you have the **Customer Support Rep Assistant** orchestrator in your preferred solution, with its earlier workflows and tools, plus the **Products** Dataverse table with its sample data. If you completed Lab 3 in this environment, keep your work. If you are starting at this lab, complete [Exercise 0 — Set up the starting state for a specialist agent](exercise-0-setup.md) to import and check the Lab 4 starter and sample data.
 
 ## Task 1 — Create the Fulfillment agent
 
@@ -75,6 +75,8 @@ Add a Dataverse tool for the Products table. This tool lets the Fulfillment agen
 1. Select **+ Add**.
 
 1. In the **Tools** list, select **List rows from selected environment** to open its settings.
+
+1. Set the tool name to `Look up products`.
 
 1. On the **Inputs** tab, configure the following inputs:
 

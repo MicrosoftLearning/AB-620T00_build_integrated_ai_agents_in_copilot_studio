@@ -10,7 +10,19 @@ Change the title above AND IN THE _config.yml FILE (so that the page header in t
 When you're ready for the labs to be live - make the repo public and enable GitHub Pages publishing from the main branch (in the repo Settings | Pages).
 -->
 
-This page lists exercises associated with Microsoft skilling content on [Microsoft Learn](https://learn.microsoft.com)
+These AB-620 labs build the **Customer Support Rep Assistant** in Microsoft Copilot Studio. Complete them in order in the same environment, or start at a later lab by importing its starter solution and checking the sample data.
+
+## Choose your starting lab
+
+| Lab | Start here |
+| --- | --- |
+| 1 — Design and configure an agent | [Create a Power Platform environment]({{ site.github.url }}/Instructions/Labs/lab-1-design-and-configure-agent/exercise-1-create-environment.html) |
+| 2 — Add workflows | [Set up the agent and Dataverse tables]({{ site.github.url }}/Instructions/Labs/lab-2-add-workflows-to-agent/exercise-0-setup.html) |
+| 3 — Integrate knowledge and tools | [Set up the starting agent and workflows]({{ site.github.url }}/Instructions/Labs/lab-3-integrate-knowledge-and-tools/exercise-0-setup.html) |
+| 4 — Configure a multi-agent solution | [Set up the starting orchestrator]({{ site.github.url }}/Instructions/Labs/lab-4-configure-multi-agent-solution/exercise-0-setup.html) |
+| 5 — Evaluate, publish, and monitor | [Set up the starting multi-agent solution]({{ site.github.url }}/Instructions/Labs/lab-5-evaluate-publish-and-manage/exercise-0-setup.html) |
+
+If you completed the preceding lab, keep your work and use its setup exercise to check the starting state; don't import a starter over an existing agent. If you're starting here, use a separate environment with Dataverse. Each starter includes the previous lab's components, **not** the sample rows or your connections. Import any missing rows separately and review connections and email recipients before testing. The full exercise list follows.
 
 <!-- You can edit the paragraph above to provide a more specific description and links to content on Learn.
 

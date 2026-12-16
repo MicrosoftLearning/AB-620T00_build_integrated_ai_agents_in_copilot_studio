@@ -40,9 +40,9 @@ Publish the agent so its current configuration is live. Publish is a separate st
 
 1. Confirm and wait for publish to complete.
 
-## Task 2 — Deploy to Microsoft Teams and Microsoft 365 Copilot
+## Task 2 — Deploy to Microsoft Teams and Microsoft Copilot
 
-Add Microsoft Teams and Microsoft 365 Copilot as channels. Both surfaces are handled through the same combined **Teams + Microsoft 365** channel in Copilot Studio, so you deploy once and reach both.
+Add Microsoft Teams and Microsoft Copilot as channels. Both surfaces are handled through the same combined **Teams + Microsoft 365** channel in Copilot Studio, so you deploy once and reach both.
 
 1. On the publish confirmation popup, select **Add channels**. Alternatively, from the agent, select **Channels** from the components panel.
 
@@ -58,8 +58,8 @@ Test the deployed agent from inside Microsoft Teams. Opening the agent in the Te
 
 1. From the agent publishing confirmation popup, select **View in Teams + Microsoft 365**. If your browser prompts you to open the Microsoft Teams, select **Cancel**. On the Microsoft Teams page, select **Use the web app instead**, and then close any welcome messages.
 
-    > [!NOTE]
-    > The agent might open directly in Microsoft Copilot instead of the Teams web app. If this happens, in Copilot Studio, select **Teams + Microsoft 365** under **Channels**. Then, on the **Use and share** tab, select **View in Teams**.
+   > [!NOTE]
+   > The agent might open directly in Microsoft Copilot instead of the Teams web app. If this happens, in Copilot Studio, select **Teams + Microsoft 365** under **Channels**. Then, on the **Use and share** tab, select **View in Teams**.
 
 1. A **Customer Support Rep Assistant** popup window is displayed. Select **Add** to install the agent in Teams.
 

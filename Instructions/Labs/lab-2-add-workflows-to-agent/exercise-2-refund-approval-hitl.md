@@ -37,7 +37,7 @@ Create a second Copilot Studio workflow with an agent-callable trigger and give 
 
 1. Select **New workflow** → **Workflow**.
 
-1. Select the **Start** node and set **Trigger type** to **When an agent calls the workflow**. A **Respond to the agent** node is added automatically.
+1. Select the **Start** node and set **Trigger type** to **When called by an agent**. A **Respond to the agent** node is added automatically.
 
 1. Rename the flow to:
 
@@ -49,7 +49,7 @@ Create a second Copilot Studio workflow with an agent-callable trigger and give 
 
 Define the three trigger inputs the agent supplies at call time — the authorization number, the requested refund amount, and the supervisor to route above-threshold requests to.
 
-1. On the **When an agent calls the workflow** node, add three inputs:
+1. On the **When an agent calls the flow** node, add three inputs:
 
     | Name | Type | Description |
     |---|---|---|
@@ -61,7 +61,7 @@ Define the three trigger inputs the agent supplies at call time — the authoriz
 
 Before you update anything, look up the Returns row by authorization number so later steps have the row ID to update.
 
-1. Add a **Microsoft Dataverse → List rows** action after the **When an agent calls the workflow** node.
+1. Add a **Microsoft Dataverse → List rows** action after the **When an agent calls the flow** node.
 
 1. On the **List rows** action, configure:
 
@@ -148,7 +148,7 @@ In the **Else** branch:
 
 1. Select **Connectors → Microsoft Dataverse → Update a row** to add an action targeting the **Returns** table.
 
-1. Configure:
+1. Configure the following:
 
     | Field | Value |
     |---|---|
@@ -188,7 +188,7 @@ Return typed outputs to the agent so it can summarize the outcome back to the re
 
 Save, publish, and attach the flow to the agent — the same publish-then-attach pattern as the previous exercise. This makes the approval flow available to the orchestrator at the next Preview turn.
 
-1. **Save** the flow, then **Publish** it.
+1. Select **Save** to save the flow, then select **Publish** to publish it.
 
 1. In **Agents**, open **Customer Support Rep Assistant**.
 
@@ -231,5 +231,8 @@ Test both branches through the agent's **Preview** tab, starting with the above-
     - The agent's reply summarizes the outcome.
 
 1. (Optional) Repeat with `requestedAmount = 40` to confirm the below-threshold path auto-approves without an approval request.
+
+> [!NOTE]
+> If the agent displays a **This tool is temporarily unavailable** error when testing the **Approve refund request** workflow, go to the agent's **Build** tab and remove the workflow from the **Tools** section. Add the workflow again, save your changes, and retry the test. If the error persists, continue to the next exercise to explore the workflow's run history.
 
 You've added a second workflow with a threshold branch, an approval action, and outcome-aware Dataverse updates — all triggered from the same rep-side conversation. In the next exercise, you inspect the run history for both flows so you can answer "what did the agent do, and what happened next" from inside Copilot Studio.
