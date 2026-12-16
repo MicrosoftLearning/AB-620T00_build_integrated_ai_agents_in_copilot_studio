@@ -41,7 +41,7 @@ Open the return-authorization flow's run history and walk through a successful r
 1. Open the most recent successful run.
 
 1. Review each step:
-    - **When an agent calls the workflow** — the four input values the agent passed in.
+    - **When an agent calls the flow** — the four input values the agent passed in.
     - **Add a new row** — the exact Dataverse payload written.
     - **Send an email** — the message body and recipient.
     - **Respond to the agent** — the outputs returned.

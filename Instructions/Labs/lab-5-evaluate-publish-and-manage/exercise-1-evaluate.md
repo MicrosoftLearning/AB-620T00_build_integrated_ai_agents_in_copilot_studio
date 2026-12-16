@@ -62,7 +62,7 @@ Create the evaluation and upload the test set. Copilot Studio runs each conversa
 
 1. Select **Conversations**.
 
-1. Upload `assets/eval-test-set.csv`.
+1. Select **Import** and upload `assets/eval-test-set.csv`.
 
 1. Name the evaluation `End-to-end evaluation`.
 

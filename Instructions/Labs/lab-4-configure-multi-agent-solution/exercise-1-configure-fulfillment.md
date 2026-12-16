@@ -76,6 +76,8 @@ Add a Dataverse tool for the Products table. This tool lets the Fulfillment agen
 
 1. In the **Tools** list, select **List rows from selected environment** to open its settings.
 
+1. Set the tool name to `Look up products`.
+
 1. On the **Inputs** tab, configure the following inputs:
 
     | Input | Setting | Value |

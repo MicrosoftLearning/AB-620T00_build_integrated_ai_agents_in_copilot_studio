@@ -23,7 +23,7 @@ This exercise should take approximately **25** minutes to complete.
 
 ## Before you start
 
-This exercise builds directly on the previous exercise in this lab. Complete [Exercise 2 — Add an MCP server as an agent tool](exercise-2-mcp-as-tool.md) first. The **Work IQ (preview)** MCP tool should be registered and tested, with both seed calendar events (`Returns policy update` and `BLD-100 motor defect confirmed`) on the tenant account's calendar.
+This exercise builds directly on the previous exercise in this lab. Complete [Exercise 2 — Add an MCP server as an agent tool](exercise-2-mcp-as-tool.md) first. The **Work IQ** MCP tool should be registered and tested, with both seed calendar events (`Returns policy update` and `BLD-100 motor defect confirmed`) on the tenant account's calendar.
 
 > [!NOTE]
 > Task 3 uses Copilot Credits. A single multi-tool prompt can trigger 3–4 tool invocations. Run once.
@@ -43,7 +43,7 @@ Attach the Outlook **Send an email** operation as a connector-based tool. A conn
 
 1. Select **+ Add**.
 
-1. Select **Office 365 Outlook** from **Tools**.
+1. Select **Send an email** from **Tools**.
 
 1. Configure the tool:
 
@@ -65,7 +65,7 @@ Audit the tools and skills now attached to the agent. Reviewing the full invento
     - **Create return authorization** (workflow-as-tool)
     - **Approve refund request** (workflow-as-tool)
     - Two **List rows from selected environment** tools for **Orders** and **Customer Records** (connector-as-tool)
-    - **Work IQ (preview)** (MCP-as-tool)
+    - **Work IQ** (MCP-as-tool)
     - **Send ad-hoc email** (connector-as-tool)
 
 1. In the **Skills** section, confirm both skills from the first lab still appear: **product-troubleshooting** and **faq-lookup**.
@@ -89,11 +89,11 @@ Run a single multi-tool prompt end-to-end. One well-shaped prompt is enough to e
 
     Replace `<your-tenant-email>` with the email address of the tenant account you're using for the lab.
 
-1. If a **Permission Required** prompt appears for **Work IQ (Preview)**, select **Approve**.
+1. If a **Permission Required** prompt appears for **Work IQ**, select **Approve**.
 
 1. Expected behavior:
     - Agent looks up order 9876 with the **Orders** tool.
-    - Agent calls **Work IQ (preview)** to retrieve the `BLD-100 motor defect confirmed` calendar event, and either in the same turn or a follow-up turn, the `Returns policy update` event.
+    - Agent calls **Work IQ** to retrieve the `BLD-100 motor defect confirmed` calendar event, and either in the same turn or a follow-up turn, the `Returns policy update` event.
     - Agent calls **Create return authorization** to authorize the return.
     - Agent calls **Send ad-hoc email** to send Priya the summary.
 

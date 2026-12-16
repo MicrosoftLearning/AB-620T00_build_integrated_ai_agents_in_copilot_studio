@@ -59,20 +59,20 @@ Download one solution ZIP for the route you chose and the files that supply miss
 
 Import the solution you chose if your agent or tables are missing. If you imported the additive package, add its tables to your existing agent solution. The complete starter already includes both the agent and tables.
 
-1. In Copilot Studio, select the ellipsis (**...**) next to your account name, and then select **Solutions**.
+1. In [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/) at `https://copilotstudio.microsoft.com`, make sure you're in the correct environment. Select the ellipsis (**...**) next to your account name, and then select **Solutions**.
 
-    > [!NOTE]
-    > If **Solutions** reroutes you to the classic Power Apps experience, select the ellipsis (**...**) next to your account name and select **Solutions** again.
+   > [!NOTE]
+   > If **Solutions** reroutes you to the classic Power Apps experience, select the ellipsis (**...**) next to your account name and select **Solutions** again.
 
-1. If your agent and all four tables already exist, skip the import and go to Task 3. Otherwise, on the command bar, select **Import solution**, choose the ZIP from Task 1, and select **Next**. If prompted, select or create connections for this environment, enter any required target values, and select **Import**. Wait for the import to complete. If it fails, review the import log before continuing.
+1. If your agent and all four tables already exist, skip the import and go to Task 3. Otherwise, on the command bar, select **Import solution**, choose the ZIP from Task 1, and select **Next** > **Next**. If prompted, select or create connections for this environment, enter any required target values, and select **Import**. Wait for the import to complete. If it fails, review the import log before continuing.
 
 1. In **Solutions**, confirm **AB-620 Additive Components** is present if you used the additive ZIP, or **Customer Support Rep Assistant** if you used the complete starter. Open **Customer Support Rep Assistant** and confirm the agent is present.
 
-1. **Only if you imported the additive package:** Open **Customer Support Rep Assistant**, select **Objects** or **See all**, then **+ Add existing** > **Table**. Select **Returns**, **Orders**, **Customer Records**, and **Products**. Select **Next**, choose **Include all objects** for each table, and select **Add**. The complete starter already includes these tables.
+1. **Only if you imported the additive package:** Open **Customer Support Rep Assistant**, select **Objects** or **See all**, then **Add existing** > **Table**. Select **Returns**, **Orders**, **Customer Records**, and **Products**. Select **Next**, choose **Include all objects** for each table, and select **Add**. The complete starter already includes these tables.
 
 1. Confirm the tables appear in your agent solution. Their columns use the `sup` publisher prefix.
 
-1. Set **Customer Support Rep Assistant** as your preferred solution if it isn't already. On the **Solutions** page, select **Set preferred solution** on the command bar and choose **Customer Support Rep Assistant**.
+1. Set **Customer Support Rep Assistant** as your preferred solution if it isn't already. On the **Solutions** page, select **Set preferred solution** on the command bar, choose **Customer Support Rep Assistant (sup)**, and then select **Apply**.
 
 ## Task 3 — Import the sample data
 
@@ -80,13 +80,15 @@ Import the sample rows into the existing Orders, Customer Records, and Products 
 
 1. Open the **Orders** table and check whether order **9876** for `priya@contoso.com` is already present. Check **Customer Records** for `priya@contoso.com` and **Products** for SKU **BLD-100**. If a table has only *some* sample rows, ask your instructor before importing the whole file so you don't create duplicates.
 
-1. For any table missing **all** its sample rows, open the matching table and select **Import** > **Import data from Excel**. If prompted to select a table, select the existing table and then **Next**. If this command isn't available, in Power Apps select **Tables** > **Import** > **Import data with Dataflows** > **Text/CSV** and choose the same existing table.
+1. For any table missing **all** its sample rows, open the matching table and select **Import** > **Import data from Excel**. If this command isn't available, in Power Apps select **Tables** > **Import** > **Import data with Dataflows** > **Text/CSV** and choose the same existing table.
 
-1. Select **Upload** and select the matching CSV that you downloaded in Task 1: `orders.csv` for **Orders**, `customer-records.csv` for **Customer Records**, or `products.csv` for **Products**.
+1. Select **Select from device** and select the matching CSV that you downloaded in Task 1: `orders.csv` for **Orders**, `customer-records.csv` for **Customer Records**, or `products.csv` for **Products**.
 
-1. Review the mappings before importing. The CSV headers match the table column display names, but confirm that each source column maps to its intended column. Check **Order ID**, **Customer email**, **SKU**, the date and currency fields, and the **Preferred channel** and **Loyalty tier** choices. If mapping shows an error, select **Map columns**, correct it, and select **Save changes**.
+1. If prompted to select a table, select the existing table and then **Next**.
 
-1. When **Mapping status** shows **Mapping was successful**, select **Import** and wait for it to finish. Repeat for each table that is entirely missing its sample rows. Do not import the header-only Returns schema file as data.
+1. Review the column mappings before you import the data. The CSV headers match the table column display names. Verify that each source column maps to the correct table column, especially date, currency, and choice columns. To resolve a mapping error, select **Map columns**, update the mapping, and then select **Save changes**.
+
+1. Confirm that the required columns are mapped and ready for import, then select **Import** and wait for it to finish. Repeat for each table that is entirely missing its sample rows.
 
 ## Task 4 — Confirm the starting state
 
@@ -102,7 +104,7 @@ Confirm that everything is in place before you author workflows. If something's 
 
 1. Open **Customer Records** and confirm it has five sample rows, including `priya@contoso.com` with preferred channel **Email** and loyalty tier **Gold**.
 
-1. Open **Products** and confirm it has six sample rows, including SKU **BLD-100** (**Countertop Blender (700W)**, 24-month warranty).
+1. Open **Products** and confirm it has six sample rows, including SKU **BLD-100**, **Countertop Blender (700W)**, 24-month warranty.
 
 > [!NOTE]
 > The first time you use a connector (**Office 365 Outlook**, **Microsoft Dataverse**, or **Approvals**) in this environment, Power Automate prompts you to sign in and asks for an optional **display name** for the connection. Leave the display name blank so that Power Automate names it, or enter a short name like `Outlook - AB-620`. This prompt appears once per connector for each user in an environment. If it doesn't appear when you configure an action later in this lab, the connection already exists.
