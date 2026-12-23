@@ -1,7 +1,7 @@
 ---
 lab:
   title: '1.3: Create an agent and configure its identity, memory, and safety'
-  description: In this exercise, you create a new agent on the GitHub Copilot harness, author natural-language instructions that define its role and tone, enable memory, confirm the default safety and access settings, and validate the behavior in Preview.
+  description: In this exercise, you create a new agent on the Microsoft Copilot harness, author natural-language instructions that define its role and tone, enable memory, confirm the default safety and access settings, and validate the behavior in Preview.
   duration: 30 minutes
   level: 200
   islab: true
@@ -38,10 +38,10 @@ To complete this exercise, you need:
 
 Create the agent shell inside your preferred solution and give it a display name reps will recognize. Skipping the conversational authoring option keeps setup predictable across every learner running this lab.
 
-1. On the Copilot Studio **Home** page, select the **Agent (GitHub Copilot)** tile to create a new agent on the GitHub Copilot harness.
+1. On the Copilot Studio **Home** page, select the **Agent** tile to create a new agent on the Microsoft Copilot harness.
 
-    > [!NOTE]
-    > If Copilot Studio prompts you with **Describe your agent**, select **Skip to configure**. Manual configuration is predictable for lab purposes and avoids credit consumption during setup.
+   > [!NOTE]
+   > If Copilot Studio prompts you with **Describe your agent**, select **Skip to configure**. Manual configuration is predictable for lab purposes and avoids credit consumption during setup.
 
 1. At the top of the **Build** tab, select the agent name field, which typically has a placeholder like `Untitled Agent` and replace the placeholder name with:
 
@@ -54,7 +54,7 @@ Create the agent shell inside your preferred solution and give it a display name
 
 ## Task 2 — Author the natural-language instructions
 
-Author the instructions that define what the agent is. Instructions are the primary way to shape behavior on the GitHub Copilot harness — they set role, tone, scope, escalation, and safety guardrails, and stay stable as you add skills, tools, and workflows on top.
+Author the instructions that define what the agent is. Instructions are the primary way to shape behavior on the Microsoft Copilot harness — they set role, tone, scope, escalation, and safety guardrails, and stay stable as you add skills, tools, and workflows on top.
 
 1. In the **Instructions** area on the **Build** tab, paste the following:
 
