@@ -40,8 +40,8 @@ Create the agent shell inside your preferred solution and give it a display name
 
 1. On the Copilot Studio **Home** page, select the **Agent** tile to create a new agent on the Microsoft Copilot harness.
 
-    > [!NOTE]
-    > If Copilot Studio prompts you with **Describe your agent**, select **Skip to configure**. Manual configuration is predictable for lab purposes and avoids credit consumption during setup.
+   > [!NOTE]
+   > If Copilot Studio prompts you with **Describe your agent**, select **Skip to configure**. Manual configuration is predictable for lab purposes and avoids credit consumption during setup.
 
 1. At the top of the **Build** tab, select the agent name field, which typically has a placeholder like `Untitled Agent` and replace the placeholder name with:
 
