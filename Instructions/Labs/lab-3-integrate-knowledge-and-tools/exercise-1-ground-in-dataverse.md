@@ -72,7 +72,7 @@ Add a second Dataverse tool for the **Customer Records** table, using the same s
 
 1. Set the tool name to **List customer records**.
 
-1. On the **Inputs** tab, keep **Filter rows** set to **Fill with AI**.
+1. On the **Inputs** tab, expand the **Optional parameters** section, and make sure **Filter rows** is set to **Fill with AI**.
 
 1. In **Description for AI**, enter:
 
