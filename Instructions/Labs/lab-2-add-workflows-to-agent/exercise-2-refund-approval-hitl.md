@@ -79,11 +79,11 @@ Add a Condition action that branches on the requested refund amount. Refunds up 
 
 1. Configure the condition with **requestedAmount** (dynamic content) as the **Property**, **Greater** as the **Operator**, and `100` as the **Value**.
 
-1. Two branches appear: **If** for refunds above $100 and **Else** for refunds of $100 or less.
+1. After you configure the condition, the **If** and **Else** branches appear. The **If** branch handles refunds above $100; the **Else** branch handles refunds of $100 or less. Configure actions in these branches in the next two tasks.
 
 ## Task 5 — Above-threshold branch: request approval
 
-Configure the above-threshold branch. When the requested amount exceeds the threshold, the flow sends the supervisor an approval request through Teams (with email fallback) and updates the Returns row based on the approval outcome.
+With both branches visible, configure the **If** branch for above-threshold refunds. When the requested amount exceeds the threshold, the flow sends the supervisor an approval request through Teams (with email fallback) and updates the Returns row based on the approval outcome.
 
 In the **If** branch:
 
