@@ -16,7 +16,7 @@ You need permission to import data into the environment. For each table that has
 
 1. Review the mappings. Confirm that **Order ID**, **Customer email**, **SKU**, the date and currency fields, and the **Preferred channel** and **Loyalty tier** choices map to their intended columns. If mapping shows an error, select **Map columns**, correct it, and select **Save changes**.
 
-1. When **Mapping status** shows **Mapping was successful**, select **Import** and wait for it to finish. Repeat for each table missing all its sample rows.
+1. When **Mapping status** shows **Mapped**, select **Import** and wait for it to finish. Repeat for each table missing all its sample rows.
 
 ## Verify the sample rows
 
