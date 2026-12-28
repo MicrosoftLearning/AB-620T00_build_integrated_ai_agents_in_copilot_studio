@@ -79,7 +79,7 @@ Add a Condition action that branches on the requested refund amount. Refunds up 
 
 1. Configure the condition with **requestedAmount** (dynamic content) as the **Property**, **Greater** as the **Operator**, and `100` as the **Value**.
 
-1. After you configure the condition, the **If** and **Else** branches appear. The **If** branch handles refunds above $100; the **Else** branch handles refunds of $100 or less. Configure actions in these branches in the next two tasks.
+1. After you configure the condition, confirm the **If** and **Else** branches appear. The **If** branch handles refunds above $100; the **Else** branch handles refunds of $100 or less. Configure actions in these branches in the next two tasks.
 
 ## Task 5 — Above-threshold branch: request approval
 
