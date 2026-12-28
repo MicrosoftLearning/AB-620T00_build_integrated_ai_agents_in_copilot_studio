@@ -8,10 +8,10 @@ These labs are designed for learners with hands-on experience building agents in
 
 Familiarity with Power Platform environments, solutions, Dataverse, and Power Automate flows will also help you complete the exercises successfully.
 
-- **Copilot Studio:** Learn about the capabilities of Microsoft Copilot Studio and how agents and workflows work. For more information, see [Start building in Microsoft Copilot Studio](https://learn.microsoft.com/en-gb/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).
+- **Copilot Studio:** Learn about the capabilities of Microsoft Copilot Studio and how agents and workflows work. For more information, see [Copilot Studio overview](https://learn.microsoft.com/en-gb/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).
 - **Workflows:** Learn how workflows automate business processes using triggers, actions, and connections. For more information, see [Workflows overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview).
 
-The setup exercises list the access and environment requirements for each starting point. If you're unsure about access or permissions, check with your instructor.
+Before starting a lab, complete the appropriate setup exercise or confirm that you have its required starting state, access, permissions, and environment configuration. If you need assistance, contact your instructor.
 
 | Start at | Setup instructions |
 | --- | --- |
