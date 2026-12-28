@@ -76,9 +76,7 @@ Import the solution you chose if your agent or tables are missing. If you import
 
 ## Task 3 — Import the sample data
 
-Import the sample rows into the existing Orders, Customer Records, and Products tables. A solution import doesn't carry their records. If Skillable or an instructor already provided all the example rows in your environment, do **not** import the CSVs again.
-
-1. Open the **Orders** table and check whether order **9876** for `priya@contoso.com` is already present. Check **Customer Records** for `priya@contoso.com` and **Products** for SKU **BLD-100**. If a table has only *some* sample rows, ask your instructor before importing the whole file so you don't create duplicates.
+Import the sample rows into the existing Orders, Customer Records, and Products tables. A solution import doesn't carry their records, so newly imported tables need the CSVs. If Skillable, an instructor, or an earlier lab already provided data, check the tables before importing: skip any complete sample set, and ask your instructor or reconcile missing rows if a table has only *some* sample rows. Don't import the whole file again and create duplicates. The expected rows are listed in Task 4.
 
 1. For any table missing **all** its sample rows, open the matching table and select **Import** > **Import data from Excel**. If this command isn't available, in Power Apps select **Tables** > **Import** > **Import data with Dataflows** > **Text/CSV** and choose the same existing table.
 

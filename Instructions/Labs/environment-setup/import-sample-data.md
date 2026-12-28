@@ -1,22 +1,10 @@
 # Import the sample Dataverse rows
 
-The Lab 2–5 starter solutions contain the **Returns**, **Orders**, **Customer Records**, and **Products** table definitions, but not the records used in the exercises. Use this page after importing a starter if your environment doesn't already contain the sample rows. If you completed earlier labs in the same environment, check the rows before importing anything again.
+The Lab 2–5 starter solutions contain the **Returns**, **Orders**, **Customer Records**, and **Products** table definitions, but not the records used in the exercises. Use this page after importing a starter to import the sample rows, then verify them below. If Skillable, an instructor, or an earlier lab already provided data, check the tables against the expected rows below before importing: skip any complete sample set, and ask your instructor or reconcile missing rows if a table has only *some* sample rows. Don't import the whole file again and create duplicates.
 
 ## Download the sample data
 
 Download [orders.csv](https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/raw/main/Allfiles/sample-data/orders.csv), [customer-records.csv](https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/raw/main/Allfiles/sample-data/customer-records.csv), and [products.csv](https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/raw/main/Allfiles/sample-data/products.csv). If a file opens in your browser, press **Ctrl+S** to save it. The **Returns** table starts empty; don't import a schema-only file as records.
-
-## Check the tables before importing
-
-In **Customer Support Rep Assistant**, check these tables:
-
-| Table | Expected rows | Example to confirm |
-| --- | --- | --- |
-| **Orders** | Seven | Order **9876** for `priya@contoso.com` |
-| **Customer Records** | Five | `priya@contoso.com`, preferred channel **Email**, loyalty tier **Gold** |
-| **Products** | Six | SKU **BLD-100**, **Countertop Blender (700W)**, 24-month warranty |
-
-If all the rows are present, skip the import. If a table contains *some* sample rows but not all of them, don't import the whole file again; ask your instructor or reconcile the missing rows first to avoid duplicates.
 
 ## Import any missing rows
 
@@ -30,4 +18,14 @@ You need permission to import data into the environment. For each table that has
 
 1. When **Mapping status** shows **Mapping was successful**, select **Import** and wait for it to finish. Repeat for each table missing all its sample rows.
 
-1. Reopen the three tables and confirm the row counts and examples above. Return to your lab's setup exercise after the rows are present.
+## Verify the sample rows
+
+In **Customer Support Rep Assistant**, reopen the three tables and confirm their row counts and examples:
+
+| Table | Expected rows | Example to confirm |
+| --- | --- | --- |
+| **Orders** | Seven | Order **9876** for `priya@contoso.com` |
+| **Customer Records** | Five | `priya@contoso.com`, preferred channel **Email**, loyalty tier **Gold** |
+| **Products** | Six | SKU **BLD-100**, **Countertop Blender (700W)**, 24-month warranty |
+
+Return to your lab's setup exercise after the rows are present.
