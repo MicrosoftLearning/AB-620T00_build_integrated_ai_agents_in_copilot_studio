@@ -38,6 +38,10 @@ To complete this exercise, you need:
 
 Create the agent shell inside your preferred solution and give it a display name reps will recognize. Skipping the conversational authoring option keeps setup predictable across every learner running this lab.
 
+1. Go to Copilot Studio by navigating to [Copilot Studio](https://copilotstudio.microsoft.com) at `https://copilotstudio.microsoft.com`.
+
+1. In the bottom-left corner, open the environment selector and confirm that it shows the environment you created in Exercise 1.
+
 1. On the Copilot Studio **Home** page, select the **Agent (GitHub Copilot)** tile to create a new agent on the GitHub Copilot harness.
 
     > [!NOTE]

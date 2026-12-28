@@ -14,10 +14,10 @@ These AB-620 labs build the **Customer Support Rep Assistant** in Microsoft Copi
 
 ## Before you begin
 
-These labs assume basic familiarity with navigating Power Platform environments and solutions, creating and testing an agent in Copilot Studio, and building a Power Automate flow. You don't need to be an expert, but if either tool is new to you, review the following introductions before starting:
+These labs are designed for learners with hands-on experience building agents in Copilot Studio, an intermediate understanding of generative AI, proficiency with REST APIs, and familiarity with Microsoft cloud services. Familiarity with Power Platform environments, solutions, Dataverse, and Power Automate flows will also help.
 
 - **Copilot Studio:** An agent uses instructions and knowledge to respond and can use tools to take actions. See [Create agents with Microsoft Copilot Studio](https://learn.microsoft.com/en-us/training/paths/power-virtual-agents-workshop/).
-- **Power Automate:** A flow starts with a trigger and runs actions; connectors and their signed-in connections let those actions access services such as Dataverse and Outlook. See [Get started with Power Automate](https://learn.microsoft.com/en-us/training/modules/get-started-flows/).
+- **Workflows:** A workflow starts with a trigger and runs actions; connections let it access services such as Dataverse and Outlook. See [Workflows overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview).
 
 The setup exercises list the access and environment requirements for each starting point. If you're unsure about access or permissions, check with your instructor.
 
