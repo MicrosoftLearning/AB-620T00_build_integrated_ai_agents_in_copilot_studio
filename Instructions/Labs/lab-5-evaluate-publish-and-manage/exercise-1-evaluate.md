@@ -13,7 +13,7 @@ lab:
 
 In this lab, you evaluate, publish, and monitor the full multi-agent **Customer Support Rep Assistant** solution. The starting state is a complete multi-agent solution — an orchestrator plus one connected specialist agent (**Fulfillment agent**), with all skills, memory, safety, workflows, Dataverse tools, MCP and connector tools, and routing configured in the previous labs. By the end of this lab, you'll have evaluated the agent, published it to a rep-facing channel, and reviewed its usage in monitoring.
 
-Evaluation is the moment you stop trusting vibes and start trusting numbers. In this exercise, you run a **curated 15-item test set** against the Customer Support Rep Assistant using Copilot Studio's built-in evaluation feature and interpret the results.
+Evaluation replaces impressions from a few test chats with consistent, repeatable evidence. In this exercise, you run a **curated 15-item test set** against the Customer Support Rep Assistant using Copilot Studio's built-in evaluation feature and interpret the results.
 
 You will complete the following tasks:
 
@@ -32,7 +32,7 @@ This exercise assumes you have the full multi-agent **Customer Support Rep Assis
 You also need the [eval-test-set.csv](assets/eval-test-set.csv) file. If it opens in the browser, press **Ctrl+S** to save it to your computer.
 
 > [!NOTE]
-> This exercise is the single most Copilot-Credits-intensive activity in this lab. Run the 15-item evaluation once. The optional candidate-model comparison uses six Preview prompts and consumes additional credits; for ILT delivery, consider a shared demonstration.
+> Running evaluations uses Copilot Credits. The optional candidate-model comparison uses additional credits.
 
 ## Task 1 — Review the test set
 
