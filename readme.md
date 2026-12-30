@@ -2,6 +2,17 @@
 
 Build an integrated AI agent solution in Microsoft Copilot Studio. Complete Labs 1–5 in order in one environment, or start at a later lab by importing its cumulative starter solution and checking the sample data and connections.
 
+## Before you begin
+
+These labs are designed for learners with hands-on experience building agents in Copilot Studio, an intermediate understanding of generative AI, proficiency with REST APIs, and familiarity with Microsoft cloud services. 
+
+Familiarity with Power Platform environments, solutions, Dataverse, and Power Automate flows will also help you complete the exercises successfully.
+
+- **Copilot Studio:** Learn about the capabilities of Microsoft Copilot Studio and how agents and workflows work. For more information, see [Copilot Studio overview](https://learn.microsoft.com/en-gb/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).
+- **Workflows:** Learn how workflows automate business processes using triggers, actions, and connections. For more information, see [Workflows overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview).
+
+Before starting a lab, complete the appropriate setup exercise or confirm that you have its required starting state, access, permissions, and environment configuration. If you need assistance, contact your instructor.
+
 | Start at | Setup instructions |
 | --- | --- |
 | Lab 1 — Design and configure an agent | [Create a Power Platform environment](Instructions/Labs/lab-1-design-and-configure-agent/exercise-1-create-environment.md) |

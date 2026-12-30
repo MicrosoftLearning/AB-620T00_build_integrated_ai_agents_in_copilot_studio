@@ -12,6 +12,17 @@ When you're ready for the labs to be live - make the repo public and enable GitH
 
 These AB-620 labs build the **Customer Support Rep Assistant** in Microsoft Copilot Studio. Complete them in order in the same environment, or start at a later lab by importing its starter solution and checking the sample data.
 
+## Before you begin
+
+These labs are designed for learners with hands-on experience building agents in Copilot Studio, an intermediate understanding of generative AI, proficiency with REST APIs, and familiarity with Microsoft cloud services. 
+
+Familiarity with Power Platform environments, solutions, Dataverse, and Power Automate flows will also help you complete the exercises successfully.
+
+- **Copilot Studio:** Learn about the capabilities of Microsoft Copilot Studio and how agents and workflows work. For more information, see [Copilot Studio overview](https://learn.microsoft.com/en-gb/microsoft-copilot-studio/fundamentals-what-is-copilot-studio).
+- **Workflows:** Learn how workflows automate business processes using triggers, actions, and connections. For more information, see [Workflows overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview).
+
+Before starting a lab, complete the appropriate setup exercise or confirm that you have its required starting state, access, permissions, and environment configuration. If you need assistance, contact your instructor.
+
 ## Choose your starting lab
 
 | Lab | Start here |
