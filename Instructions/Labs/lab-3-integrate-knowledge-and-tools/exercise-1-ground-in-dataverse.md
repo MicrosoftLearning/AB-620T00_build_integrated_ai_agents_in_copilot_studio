@@ -72,11 +72,15 @@ Add a second Dataverse tool for the **Customer Records** table, using the same s
 
 1. Set the tool name to **List customer records**.
 
+1. On the **Inputs** tab, expand the **Optional parameters** section, and make sure **Filter rows** is set to **Fill with AI**.
+
 1. In **Description for AI**, enter:
 
     ```text
-    Retrieves customer profile records from the Customer Records table. Each row represents one customer and includes the preferred contact channel, loyalty tier, and support notes. Use this tool when a customer support rep asks about a customer's history or preferences.
+    Retrieves customer profile records from the Customer Records table. Each row represents one customer and includes the preferred contact channel, loyalty tier, and support notes. Use this tool when a customer support rep asks about a customer's history or preferences. When searching by customer email, use the exact Dataverse logical column name sup_customeremail in the OData filter. For example: sup_customeremail eq 'priya@contoso.com'. Do not use sup_email or invent column names.
     ```
+
+    The logical column name is used in the filter, not the column's display name or schema name.
 
 1. Select **Done**.
 
