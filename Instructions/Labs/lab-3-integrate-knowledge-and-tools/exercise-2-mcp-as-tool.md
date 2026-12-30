@@ -45,7 +45,7 @@ Seed your calendar with two support-ops events the Preview test in Task 4 will r
 
     | Event title | Date | Body / notes |
     |---|---|---|
-    | `Returns policy update — supervisor approval now required over $200` | ~60 days ago | `As of this date, refunds of $200 or more require supervisor approval. The Approve refund request workflow enforces this routing automatically. Refunds under $200 remain rep-approvable.` |
+    | `Returns policy update — supervisor approval now required over $100` | ~60 days ago | `As of this date, refunds over $100 require supervisor approval. The Approve refund request workflow enforces this routing automatically. Refunds of $100 or less remain rep-approvable.` |
     | `BLD-100 motor defect confirmed — auto-approve returns, waive restocking fee` | ~30 days ago | `Engineering confirmed the motor-shutoff defect on BLD-100 units shipped January through March. Auto-approve returns for units in this window and waive the standard restocking fee. Offer a replacement from later production runs (serial prefix BLD-100-K or later).` |
 
     > [!TIP]
@@ -122,7 +122,7 @@ Test the MCP tool through the agent's **Preview** tab. Two rep-framed prompts �
     Priya's refund on order 9876 would be about $340. What's our current policy — can I approve that myself, or does it need supervisor sign-off? Check the calendar for our latest policy change.
     ```
 
-    Confirm the agent retrieves the `Returns policy update` calendar event and answers based on the event body: refunds of $200 or more require supervisor approval, which the **Approve refund request** workflow enforces.
+    Confirm the agent retrieves the `Returns policy update` calendar event and answers based on the event body: refunds over $100 require supervisor approval, which the **Approve refund request** workflow enforces.
 
 If either prompt returns "no relevant results found" and you've already waited for indexing, tighten the server-level description in Task 3 so its wording more directly matches the prompt.
 
